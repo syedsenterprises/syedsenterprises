@@ -138,6 +138,11 @@ main { display: block; }
 }
 .mark-sheet .mark-glyph::before { top: 18%; }
 .mark-sheet .mark-glyph::after { top: 78%; }
+.mark-sheet .founder-photo {
+  display: block; width: 100%; aspect-ratio: 1; object-fit: cover;
+  border: var(--rule-hair) solid var(--color-ink);
+  border-radius: var(--radius-card);
+}
 .mark-readout {
   display: flex; justify-content: space-between; gap: var(--space-sm);
   margin-top: var(--space-sm);
