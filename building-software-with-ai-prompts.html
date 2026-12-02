@@ -10,6 +10,9 @@
 <meta property="og:description" content="Prompt engineering is how one student founder ships real software with no team and no budget. The workflow, the free stack, and the verification habit that keeps it honest.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://syedsenterprises.org/building-software-with-ai-prompts.html">
+<meta property="og:image" content="https://syedsenterprises.org/images/ai-prompts.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://syedsenterprises.org/images/ai-prompts.jpg">
 <meta name="theme-color" content="#f8f7f3">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -18,21 +21,27 @@
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "How to Build Software with AI Prompts as a Student",
-  "description": "Prompt engineering is how one student founder ships real software with no team and no budget. The workflow, the free stack, and the verification habit that keeps it honest.",
-  "datePublished": "2026-11-22",
-  "author": {
-    "@type": "Person",
-    "name": "Syed Shahed",
-    "url": "https://syedsenterprises.org/about/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Syed Enterprises",
-    "url": "https://syedsenterprises.org/"
-  },
-  "mainEntityOfPage": "https://syedsenterprises.org/building-software-with-ai-prompts.html"
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to Build Software with AI Prompts as a Student",
+      "description": "Prompt engineering is how one student founder ships real software with no team and no budget. The workflow, the free stack, and the verification habit that keeps it honest.",
+      "datePublished": "2026-11-22",
+      "dateModified": "2026-12-02",
+      "author": {
+        "@type": "Person",
+        "name": "Syed Shahed",
+        "url": "https://syedsenterprises.org/about/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Syed Enterprises",
+        "url": "https://syedsenterprises.org/"
+      },
+      "mainEntityOfPage": "https://syedsenterprises.org/building-software-with-ai-prompts.html",
+      "image": "https://syedsenterprises.org/images/ai-prompts.jpg"
+    }
+  ]
 }
 </script>
 </head>
@@ -61,6 +70,13 @@
   <h1>How to Build Software with AI Prompts as a Student</h1>
   <p class="lead">The bottleneck has moved. It used to be typing code; now it is specifying clearly enough for an AI to build the right thing, and then checking, live, that it actually did. This is the workflow one student founder uses to ship real software with no team and no budget.</p>
   <p class="byline">By Syed Shahed, Founder &amp; CEO, Syed Enterprises, 22 November 2026, 6 min read</p>
+
+  <figure class="article-figure"><img src="/images/ai-prompts.jpg" alt="Words flowing from a laptop screen and turning into website pages" width="1920" height="1280" loading="lazy"><figcaption>Words in, websites out: the prompt workflow.</figcaption></figure>
+
+  <div class="note-box">
+    <h2>In short</h2>
+    <p>Every venture here is built the same way: a one-page brief, AI agents doing the execution, and a human verifying everything live before it ships. The stack is free until revenue pays for something better.</p>
+  </div>
 
   <p>Every venture at <a href="/">Syed Enterprises</a>, the AI tools directory, the SEO software, the CRM, the search engine, was built the same way: a human writes the brief, AI agents do the building, and the human verifies the result before anything goes live. The method has a name in the wider world now: prompt engineering. This article is the honest version of it, including the parts that fail.</p>
 
@@ -152,6 +168,68 @@
 <p class="foot-note">© 2026 Syed Enterprises. Founded by Syed Shahed, Hyderabad, India. Every figure on this site is stated as it is: no invented metrics, no borrowed logos, no testimonials. <a href="privacy.html">Privacy policy</a>.</p>
 </div></footer>
 <button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-<script src="site.js" defer></script>
+<script>
+// Syed Enterprises — small, honest JavaScript. No tracking, no frameworks.
+(function () {
+  // Mobile nav toggle
+  var toggle = document.querySelector(".nav-toggle");
+  var nav = document.getElementById("main-nav");
+  if (toggle && nav) {
+    toggle.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.textContent = open ? "Close" : "Menu";
+    });
+  }
+
+  // FAQ accordion
+  document.querySelectorAll(".faq-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var item = btn.closest(".faq-item");
+      var panel = item.querySelector(".faq-panel");
+      var open = item.classList.toggle("open");
+      panel.classList.toggle("open", open);
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  // Back to top
+  var toTop = document.querySelector(".to-top");
+  if (toTop) {
+    var onScroll = function () {
+      toTop.classList.toggle("show", window.scrollY > 600);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+    toTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  // Contact form: builds a mailto link, sends nothing itself.
+  var form = document.getElementById("contact-form");
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var name = document.getElementById("cf-name").value.trim();
+      var email = document.getElementById("cf-email").value.trim();
+      var msg = document.getElementById("cf-msg").value.trim();
+      var ok = true;
+      var setErr = function (id, bad) {
+        document.getElementById(id).hidden = !bad;
+        if (bad) ok = false;
+      };
+      setErr("cf-name-err", name === "");
+      setErr("cf-email-err", !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email));
+      setErr("cf-msg-err", msg === "");
+      if (!ok) return;
+      var subject = encodeURIComponent("Message from " + name + " (via syedsenterprises.org)");
+      var body = encodeURIComponent(msg + "\n\n— " + name + " <" + email + ">");
+      window.location.href = "mailto:syedsinterprises@gmail.com?subject=" + subject + "&body=" + body;
+      document.getElementById("cf-done").hidden = false;
+    });
+  }
+})();
+</script>
 </body>
 </html>

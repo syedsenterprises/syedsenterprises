@@ -80,7 +80,7 @@
       "position": 7,
       "item": {
         "@type": "WebSite",
-        "name": "Nano Ghost Gamer",
+        "name": "Ampersent",
         "url": "https://www.youtube.com/@Ampersent"
       }
     },
@@ -154,10 +154,10 @@
 <article class="row"><div><h2>RepRoaster</h2><p class="row-meta">Paused, site offline</p></div><div><p class="row-line">Gym management software for independent gyms. <a href="https://reproaster.store">Visit RepRoaster</a></p></div></article>
 <article class="row"><div><h2>Estate Path CRM</h2><p class="row-meta">Live</p></div><div><p class="row-line">Leads, listings and follow-ups for agencies. <a href="https://crm.estatepath.online">Visit the CRM</a></p></div></article>
 <article class="row"><div><h2>Web3User</h2><p class="row-meta">In development, 21% production-ready</p></div><div><p class="row-line">Off-chain policy checks for ERC-20 transfers. <a href="https://web3user.tech">Visit Web3User</a></p></div></article>
-<article class="row"><div><h2>Nano Ghost Gamer</h2><p class="row-meta">Channel closed November 2026</p></div><div><p class="row-line">A gaming YouTube channel. <a href="https://www.youtube.com/@Ampersent">Watch Ampersent</a></p></div></article>
+<article class="row"><div><h2>Ampersent</h2><p class="row-meta">Live</p></div><div><p class="row-line">A YouTube channel on finance, AI, Web3 and skill-building. <a href="https://www.youtube.com/@Ampersent">Watch Ampersent</a></p></div></article>
 <article class="row"><div><h2>Digital Products</h2><p class="row-meta">Live on Gumroad</p></div><div><p class="row-line">Real-estate exam packs, cheat sheets, workbooks. <a href="https://syedventures.gumroad.com">Visit the store</a></p></div></article>
 <article class="row"><div><h2>Open Source</h2><p class="row-meta">Live on GitHub</p></div><div><p class="row-line">neon-breaker, mortgage calculator, equation-visualizer, blogger-seo-toolkit. <a href="https://github.com/syedsenterprises">Visit GitHub</a></p></div></article>
-<article class="row"><div><h2>Agensi Skills</h2><p class="row-meta">Live</p></div><div><p class="row-line">Seventeen workflow skills, nine dollars each. <a href="https://agensi.io/creators/syeds-enterprises">Visit Agensi</a></p></div></article>
+<article class="row"><div><h2>Agensi Skills</h2><p class="row-meta">Live</p></div><div><p class="row-line">Twenty-four workflow skills, nine dollars each. <a href="https://agensi.io/creators/syeds-enterprises">Visit Agensi</a></p></div></article>
 <article class="row"><div><h2>SEOForge</h2><p class="row-meta">Live, v2.12.0</p></div><div><p class="row-line">Audits, keywords, rank tracking, publishing Studio. <a href="https://seoforge.syedsenterprises.org/">Visit SEOForge</a></p></div></article>
 </div>
 <div class="note-box"><h2>Paused and closed</h3>
@@ -196,6 +196,68 @@
 <p class="foot-note">© 2026 Syed Enterprises. Founded by Syed Shahed, Hyderabad, India. Every figure on this site is stated as it is: no invented metrics, no borrowed logos, no testimonials. <a href="../privacy.html">Privacy policy</a>.</p>
 </div></footer>
 <button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-<script src="../site.js" defer></script>
+<script>
+// Syed Enterprises — small, honest JavaScript. No tracking, no frameworks.
+(function () {
+  // Mobile nav toggle
+  var toggle = document.querySelector(".nav-toggle");
+  var nav = document.getElementById("main-nav");
+  if (toggle && nav) {
+    toggle.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.textContent = open ? "Close" : "Menu";
+    });
+  }
+
+  // FAQ accordion
+  document.querySelectorAll(".faq-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var item = btn.closest(".faq-item");
+      var panel = item.querySelector(".faq-panel");
+      var open = item.classList.toggle("open");
+      panel.classList.toggle("open", open);
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  // Back to top
+  var toTop = document.querySelector(".to-top");
+  if (toTop) {
+    var onScroll = function () {
+      toTop.classList.toggle("show", window.scrollY > 600);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+    toTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  // Contact form: builds a mailto link, sends nothing itself.
+  var form = document.getElementById("contact-form");
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var name = document.getElementById("cf-name").value.trim();
+      var email = document.getElementById("cf-email").value.trim();
+      var msg = document.getElementById("cf-msg").value.trim();
+      var ok = true;
+      var setErr = function (id, bad) {
+        document.getElementById(id).hidden = !bad;
+        if (bad) ok = false;
+      };
+      setErr("cf-name-err", name === "");
+      setErr("cf-email-err", !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email));
+      setErr("cf-msg-err", msg === "");
+      if (!ok) return;
+      var subject = encodeURIComponent("Message from " + name + " (via syedsenterprises.org)");
+      var body = encodeURIComponent(msg + "\n\n— " + name + " <" + email + ">");
+      window.location.href = "mailto:syedsinterprises@gmail.com?subject=" + subject + "&body=" + body;
+      document.getElementById("cf-done").hidden = false;
+    });
+  }
+})();
+</script>
 </body>
 </html>
