@@ -121,6 +121,7 @@ def head(rel, title, desc, canon, og_type="website", jsonld=None, image=None, no
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>if(location.hostname==='www.syedsenterprises.org'){location.replace('https://syedsenterprises.org'+location.pathname+location.search+location.hash);}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>""" + esc(title) + """</title>
 <meta name="description" content=\"""" + esc(desc) + """\">""" + noindex_meta + """
@@ -472,14 +473,26 @@ PRODUCTS = [
 
 
 def products_jsonld():
+    # Only fields with real data behind them are emitted. The products have
+    # no product images, no reviews or ratings, and no stated return policy,
+    # and they are digital downloads (the page says "There is nothing to
+    # ship"), so image, review/aggregateRating, hasMerchantReturnPolicy and
+    # shippingDetails are deliberately left out rather than invented.
     items = []
     for i, (name, price, desc, url) in enumerate(PRODUCTS):
-        p = {"@type": "Product", "name": name, "description": desc, "url": url}
+        p = {"@type": "Product", "name": name, "description": desc, "url": url,
+             "brand": {"@type": "Brand", "name": "Syed Enterprises"}}
+        code = url.rstrip("/").rsplit("/", 1)[-1]
+        p["identifier"] = {"@type": "PropertyValue", "propertyID": "Gumroad",
+                           "value": code}
         pr = price.replace("$", "").replace("+", "").strip()
+        if pr.lower() == "free":
+            pr = "0"
         try:
             float(pr)
             p["offers"] = {"@type": "Offer", "price": pr, "priceCurrency": "USD",
-                           "availability": "https://schema.org/InStock"}
+                           "availability": "https://schema.org/InStock",
+                           "url": url}
         except ValueError:
             pass
         items.append({"@type": "ListItem", "position": i + 1, "item": p})
@@ -1123,6 +1136,12 @@ def mirror_public():
         rel = path.relative_to(ROOT)
         if rel == Path("index.html"):
             continue
+        # Dead Vite/React scaffolding is not site content and must never be
+        # published: the src/ tree and the build config files stay out of dist/.
+        if rel.parts[0] == "src" or rel.name in (
+                "postcss.config.js", "tailwind.config.js", "vite.config.js",
+                "script.js", "styles.css"):
+            continue
         dest = pub / rel
         dest.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(path, dest)
@@ -1191,6 +1210,54 @@ Sitemap: """ + SITE + """/sitemap.xml
 """
 
 
+# Cloudflare Pages redirects, written to public/_redirects (Vite copies
+# public/ verbatim into dist/, where Pages parses it). Static rules only:
+# Pages _redirects cannot do domain-level redirects, so www -> apex is
+# handled by the inline script in head() instead, and the proper permanent
+# fix is a 301 Redirect Rule in the Cloudflare dashboard.
+REDIRECTS_TEXT = """# /articles/ URLs served the homepage through the SPA fallback; the real
+# articles live at the root slugs.
+/articles/first-20-dollars-online /first-20-dollars-online 301
+/articles/first-20-dollars-online.html /first-20-dollars-online 301
+/articles/building-software-with-ai-prompts /building-software-with-ai-prompts 301
+/articles/building-software-with-ai-prompts.html /building-software-with-ai-prompts 301
+/articles/syed-enterprises-story /syed-enterprises-story 301
+/articles/syed-enterprises-story.html /syed-enterprises-story 301
+/articles/start-business-student-no-money-india /start-business-student-no-money-india 301
+/articles/start-business-student-no-money-india.html /start-business-student-no-money-india 301
+# how-i-started-my-business-at-15 was never built as an article (no file,
+# no link, not in the sitemap), so its /articles/ URL goes to the index.
+/articles/how-i-started-my-business-at-15 /articles 301
+/articles/how-i-started-my-business-at-15.html /articles 301
+# Superseded research pages, replaced by the developer-agent and AQI pages.
+/research/gemma-4-coding-agent /research/gemma-4-developer-agent 301
+/research/gemma-4-coding-agent.html /research/gemma-4-developer-agent 301
+/research/hyderabad-air-quality /research/hyderabad-aqi-2015-2020 301
+/research/hyderabad-air-quality.html /research/hyderabad-aqi-2015-2020 301
+"""
+
+
+def not_found_page():
+    # A top-level 404.html disables Cloudflare Pages' SPA fallback, so
+    # unknown paths return a real 404 instead of the homepage with a 200.
+    body = """<section class="section"><div class="container"><div class="prose">
+<h1>Page not found</h1>
+<p class="lead">This page does not exist on syedsenterprises.org.</p>
+<p>It may have moved, or the address may have a typo. These pages do exist:</p>
+<ul>
+<li><a href="/">Home — Syed Enterprises</a></li>
+<li><a href="/articles">Articles by Syed Shahed</a></li>
+<li><a href="/products/">Products</a></li>
+<li><a href="/ventures/">Ventures</a></li>
+<li><a href="/contact/">Contact</a></li>
+</ul>
+</div></div></section>
+"""
+    return doc("", "", "Page not found — Syed Enterprises",
+              "The page you asked for does not exist on syedsenterprises.org.",
+              SITE + "/404", body)
+
+
 def main():
     write(ROOT / "index.html", home_page())
     write(ROOT / "about" / "index.html", about_page())
@@ -1213,6 +1280,8 @@ def main():
     write(ROOT / "sitemap.xml", sitemap_xml())
     write(ROOT / "robots.txt", ROBOTS_TXT)
     write(ROOT / "site.js", SITE_JS)
+    write(ROOT / "public" / "_redirects", REDIRECTS_TEXT)
+    write(ROOT / "public" / "404.html", not_found_page())
     mirror_public()
 
 
