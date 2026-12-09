@@ -23,5 +23,28 @@ Allow: /
 
 User-agent: DuckAssistBot
 Allow: /
+Disallow: /blog
+Disallow: /blog/
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
 
 Sitemap: https://syedsenterprises.org/sitemap.xml
