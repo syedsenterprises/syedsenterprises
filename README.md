@@ -9,7 +9,6 @@
 
 [![Website](https://img.shields.io/badge/Website-syedsenterprises.org-0A1931?style=for-the-badge&logo=googlechrome&logoColor=F2C94C)](https://syedsenterprises.org)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Syed_Shahed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syedsenterprises)
-[![YouTube](https://img.shields.io/badge/YouTube-Nano_Ghost_Gamer-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@nanoghostgamer)
 [![Gmail](https://img.shields.io/badge/Email-syedsinterprises@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:syedsinterprises@gmail.com)
 
 ![Profile views](https://komarev.com/ghpvc/?username=syedsenterprises&label=Profile%20views&color=F2C94C&style=flat)
@@ -20,26 +19,24 @@
 
 ---
 
-
 :heart: Sponsor my open-source work: https://github.com/sponsors/syedsenterprises
 
 ## 🚀 What I'm building
 
-**Syed Enterprises** — one company, nine ventures: real estate, AI tools, gym software, a CRM, digital products, gaming and more. Everything below is live, and everything is built in public.
+**Syed Enterprises** — one company, eight ventures: real estate, AI tools, SEO tools, Web3 safety and digital products. Everything below is live, and everything is built in public.
 
 | Venture | What it is | Link |
 |---|---|---|
-| 🏠 **Estate Path** | Florida real estate guides, mortgage calculator & exam prep | [estatepath.online](https://www.estatepath.online) |
-| 🔍 **LookForIt** | Directory of 153 verified AI tools | [lookforit.xyz](https://lookforit.xyz) |
-| 🏋️ **RepRoaster** | Gym management software for independent gyms in India | [reproaster.store](https://www.reproaster.store) |
-| 🤝 **Real Estate CRM** | CRM for real estate agencies | [crm.estatepath.online](https://crm.estatepath.online) |
-| 🇮🇳 **Let Us Assume** | Money-making guides for India | [letusassume.in](https://www.letusassume.in) |
-| 🎮 **Nano Ghost Gamer** | Gaming YouTube channel | [YouTube](https://www.youtube.com/@nanoghostgamer) |
-| 🔐 **Web3User** | Experimental Web3 permission lab (not for real funds) | [web3user.tech](https://web3user.tech) |
+| 🏠 **Estate Path** | Florida real estate guides, mortgage calculator & exam prep — 57 articles | [estatepath.online](https://www.estatepath.online) |
+| 🔍 **LookForIt** | Directory of 153 verified AI tools + 51 articles | [lookforit.xyz](https://lookforit.xyz) |
+| 📈 **SEOForge** | SEO, ads & links in one place — free audit, rank tracking, RaaS $30/link | [seoforge.syedsenterprises.org](https://seoforge.syedsenterprises.org) |
+| 🛡️ **Fraud Checker** | Free open-source scam checker — message, link, UPI ID & call checks | [github.com/syedsenterprises/fraud-checker](https://github.com/syedsenterprises/fraud-checker) |
+| 🇮🇳 **Let Us Assume** | Money-making guides for India — 31 articles | [letusassume.in](https://www.letusassume.in) |
+| 🔐 **Web3User** | Off-chain permission lab for AI agents — 21% production-ready, not for real funds | [web3user.tech](https://web3user.tech) |
 | 📚 **Gumroad products** | Florida real estate exam prep packs | [syedventures.gumroad.com](https://syedventures.gumroad.com) |
 | 📊 **Command Dashboard** | All earnings, methods & progress in one place | [syedsenterprises.github.io/dashboard](https://syedsenterprises.github.io/dashboard/) |
 
-> 💰 **Building in public, honestly:** $23 earned so far, on the road to a $2,000 revenue goal. First sale: a $20 sponsored link placement for Krea on LookForIt.
+> 💰 **Building in public, honestly:** $20 earned so far, on the road to a $500 goal. First sale: a $20 sponsored link placement for Krea on LookForIt.
 
 ---
 
@@ -74,8 +71,10 @@
 
 | Project | What it is | Language |
 |---|---|---|
+| [seoforge](https://github.com/syedsenterprises/seoforge) | SEO, ads & links in one place — free audit, rank tracking, RaaS | HTML / JavaScript |
+| [fraud-checker](https://github.com/syedsenterprises/fraud-checker) | Free open-source scam checker — runs in your browser, nothing sent to a server | HTML |
 | [lookforit](https://github.com/syedsenterprises/lookforit) | Directory of 153 verified AI tools | HTML |
-| [Web3User-Permission-Lab](https://github.com/syedsenterprises/Web3User-Permission-Lab) | Off-chain ERC-20 transfer policy SDK (private repo — see [web3user.tech](https://web3user.tech)) | TypeScript |
+| [Web3User-Permission-Lab](https://github.com/syedsenterprises/Web3User-Permission-Lab) | Off-chain permission SDK for AI agents — policy checks, Ed25519 authorisations, budgets, revocation | TypeScript |
 | [equation-visualizer](https://github.com/syedsenterprises/equation-visualizer) | Live plots, roots, derivatives & step-by-step solving for any equation | Python |
 | [estatepath-theme](https://github.com/syedsenterprises/estatepath-theme) | Clean responsive Blogger theme with dark mode, calculator & SEO schema | HTML/CSS |
 | [florida-mortgage-calculator](https://github.com/syedsenterprises/florida-mortgage-calculator) | Embeddable mortgage calculator widget with Florida defaults | JavaScript |
@@ -85,19 +84,20 @@
 
 ## 🏆 Highlights
 
-- ⚛️ **Kaggle — Google Quantum AI competition:** best score **1.08972** on verifiable quantum circuit compilation (deadline Jan 2027)
+- ⚛️ **Kaggle — Google Quantum AI competition:** best score **33.16365** on verifiable quantum circuit compilation (merger deadline 13 Jan 2027)
 - 🎓 **IIT research internship track:** summer 2027, quantum computing — direct professor outreach
 - 🛒 **First revenue:** $20 from Krea (Nov 2026) — a dofollow link on LookForIt
-- 🧰 **Open source tools:** Blogger SEO toolkit, Florida mortgage calculator, Neon Breaker game, Equation Visualizer
+- 📄 **Research papers:** two papers published on Zenodo (Nov 2026) — small-model coding agents & Hyderabad air quality
+- 🧰 **Open source tools:** Fraud Checker, SEOForge, Blogger SEO toolkit, Florida mortgage calculator, Neon Breaker game, Equation Visualizer
 
 ---
 
 ## 🎯 Right now
 
-- 🔭 Building the Real Estate CRM + RepRoaster into paying products
-- 🌱 Growing Estate Path + LookForIt traffic (Search Console & Bing, sitemaps submitted)
-- 📝 Publishing Mon / Wed / Fri on Estate Path, daily Shorts on Nano Ghost Gamer
-- 💬 Open to: collaborations, paid link placements, freelance SEO writing
+- 🔭 Building SEOForge + the Web3User Permission Lab (21% production-ready)
+- 🌱 Growing Estate Path (57 posts, 54 clicks in Nov 2026) + LookForIt (153 tools) traffic
+- 📝 Publishing Mon / Wed / Fri on Estate Path
+- 💬 Open to: collaborations, paid link placements, freelance SEO / digital marketing
 
 ---
 
@@ -118,6 +118,6 @@
 
 **⭐ If you like what I'm building, star a repo — it keeps me going.**
 
-*Last updated: 7 Nov 2026 · Hyderabad, India*
+*Last updated: 10 Dec 2026 · Hyderabad, India*
 
 </div>
