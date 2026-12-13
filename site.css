@@ -75,7 +75,7 @@
   min-height: 48px; line-height: 48px; padding: 0 var(--space-lg);
   border: var(--rule-hair) solid var(--color-ink); border-radius: var(--radius-card);
   color: var(--color-ink); background: transparent; cursor: pointer;
-  position: relative; white-space: nowrap;
+  position: relative; white-space: normal;
   transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out);
 }
 .btn::after { content: ""; position: absolute; inset: 2px; border: var(--rule-hair) solid var(--color-mark); border-radius: 1px; pointer-events: none; }
@@ -147,7 +147,7 @@ main { display: block; }
   display: flex; justify-content: space-between; gap: var(--space-sm);
   margin-top: var(--space-sm);
   font-size: var(--text-sm); color: var(--color-muted);
-  white-space: nowrap;
+  white-space: normal;
 }
 .mark-cap { margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
 
@@ -209,7 +209,7 @@ main { display: block; }
   display: flex; align-items: center; justify-content: space-between; gap: var(--space-md);
   width: 100%; padding: var(--space-md) 0; background: none; border: 0; cursor: pointer;
   text-align: left; font-size: var(--text-lg); font-weight: 500; line-height: 1.35; color: var(--color-ink);
-  white-space: nowrap;
+  white-space: normal;
 }
 .faq-btn:hover { color: var(--color-accent-ink); }
 .faq-icon { flex: none; width: 30px; height: 30px; border-radius: 50%; border: var(--rule-hair) solid var(--color-rule); position: relative; transition: transform var(--dur-long) var(--ease-out); }
@@ -326,3 +326,11 @@ main { display: block; }
   .faq-panel, .faq-icon, .btn, .to-top { transition: none; }
   html { scroll-behavior: auto; }
 }
+
+/* ---------- FAQ accordion (details) ---------- */
+.faq-section .container{max-width:920px}
+details.faq-item summary{list-style:none}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary:focus-visible{outline:2px solid var(--color-accent);outline-offset:3px;border-radius:4px}
+details.faq-item[open] .faq-icon{transform:rotate(135deg)}
+details.faq-item .faq-panel-in p{padding-bottom:var(--space-lg);color:var(--color-ink-2);max-width:65ch}
