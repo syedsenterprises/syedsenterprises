@@ -47,4 +47,7 @@ Allow: /
 User-agent: DuckAssistBot
 Allow: /
 
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://syedsenterprises.org/sitemap.xml
