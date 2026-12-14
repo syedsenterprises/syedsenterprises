@@ -23,17 +23,19 @@
 
 ## 🚀 What I'm building
 
-**Syed Enterprises** — one company, eight ventures: real estate, AI tools, SEO tools, Web3 safety and digital products. Everything below is live, and everything is built in public.
+**Syed Enterprises** — one company, 12 ventures: real estate, AI tools, SEO tools, Web3 safety, education and digital products. Built in public, with honest status on every line.
 
 | Venture | What it is | Link |
 |---|---|---|
-| 🏠 **Estate Path** | Florida real estate guides, mortgage calculator & exam prep — 57 articles | [estatepath.online](https://www.estatepath.online) |
+| 🏠 **Estate Path** | Florida real estate guides, mortgage calculator & exam prep — 58 articles | [estatepath.online](https://www.estatepath.online) |
 | 🔍 **LookForIt** | Directory of 153 verified AI tools + 51 articles | [lookforit.xyz](https://lookforit.xyz) |
 | 📈 **SEOForge** | SEO, ads & links in one place — free audit, rank tracking, RaaS $30/link | [seoforge.syedsenterprises.org](https://seoforge.syedsenterprises.org) |
 | 🛡️ **Fraud Checker** | Free open-source scam checker — message, link, UPI ID & call checks | [github.com/syedsenterprises/fraud-checker](https://github.com/syedsenterprises/fraud-checker) |
 | 🇮🇳 **Let Us Assume** | Money-making guides for India — 31 articles | [letusassume.in](https://www.letusassume.in) |
 | 🔐 **Web3User** | Off-chain permission lab for AI agents — 21% production-ready, not for real funds | [web3user.tech](https://web3user.tech) |
 | 📚 **Gumroad products** | Florida real estate exam prep packs | [syedventures.gumroad.com](https://syedventures.gumroad.com) |
+| 🎓 **StemTutor (Maieutic)** | Socratic STEM tutor — calculus, physics, chemistry; spoiler-free hints, photo input, KaTeX. New, runs on your own Gemini key | [github.com/syedsenterprises/StemTutor](https://github.com/syedsenterprises/StemTutor) |
+| 🤖 **E.D.I.T.H Agent** | Open operator-agent system prompt + fine-tuned Qwen2.5-1.5B model (59.1% held-out eval, stated plainly) | [github.com/syedsenterprises/edith-agent](https://github.com/syedsenterprises/edith-agent) |
 | 📊 **Command Dashboard** | All earnings, methods & progress in one place | [syedsenterprises.github.io/dashboard](https://syedsenterprises.github.io/dashboard/) |
 
 > 💰 **Building in public, honestly:** $20 earned so far, on the road to a $500 goal. First sale: a $20 sponsored link placement for Krea on LookForIt.
@@ -71,6 +73,9 @@
 
 | Project | What it is | Language |
 |---|---|---|
+| [StemTutor](https://github.com/syedsenterprises/StemTutor) | Socratic STEM homework tutor — guided steps, spoiler-free hints, KaTeX, photo input | TypeScript / React |
+| [edith-agent](https://github.com/syedsenterprises/edith-agent) | Operator AI agent: system prompt for any model + Qwen2.5-1.5B LoRA trained on its skills | Python / Markdown |
+| [invoice-extraction-lora](https://github.com/syedsenterprises/invoice-extraction-lora) | Qwen2.5-0.5B LoRA: invoice text → structured JSON, 99.8% eval accuracy | Python |
 | [seoforge](https://github.com/syedsenterprises/seoforge) | SEO, ads & links in one place — free audit, rank tracking, RaaS | HTML / JavaScript |
 | [fraud-checker](https://github.com/syedsenterprises/fraud-checker) | Free open-source scam checker — runs in your browser, nothing sent to a server | HTML |
 | [lookforit](https://github.com/syedsenterprises/lookforit) | Directory of 153 verified AI tools | HTML |
@@ -79,6 +84,15 @@
 | [estatepath-theme](https://github.com/syedsenterprises/estatepath-theme) | Clean responsive Blogger theme with dark mode, calculator & SEO schema | HTML/CSS |
 | [florida-mortgage-calculator](https://github.com/syedsenterprises/florida-mortgage-calculator) | Embeddable mortgage calculator widget with Florida defaults | JavaScript |
 | [neon-breaker](https://github.com/syedsenterprises/neon-breaker) | Single-file HTML5 Breakout game, 8 levels, 6 power-ups | HTML |
+
+---
+
+## 🧠 Fine-tuned models (Hugging Face)
+
+| Model | What it is | Honest score |
+|---|---|---|
+| [edith-agent-qwen2.5-1.5b](https://huggingface.co/syedsenterprises/edith-agent-qwen2.5-1.5b) | Qwen2.5-1.5B LoRA trained on 600 operator-behaviour pairs | 59.1% held-out eval — behaviour started, not mastered |
+| [invoice-extraction-qwen2.5-0.5b](https://huggingface.co/syedsenterprises/invoice-extraction-qwen2.5-0.5b) | Qwen2.5-0.5B LoRA, invoice text → JSON | 99.8% eval, 8/8 unseen live test |
 
 ---
 
@@ -94,8 +108,9 @@
 
 ## 🎯 Right now
 
-- 🔭 Building SEOForge + the Web3User Permission Lab (21% production-ready)
-- 🌱 Growing Estate Path (57 posts, 54 clicks in Nov 2026) + LookForIt (153 tools) traffic
+- 🎓 Final-year B.Sc. Computer Science (completing Jul 2027) — semester exams first, building between papers
+- 🔭 Building SEOForge, StemTutor + the Web3User Permission Lab (21% production-ready, production NO-GO until independent audit)
+- 🌱 Growing Estate Path (58 posts, 54 clicks in Nov 2026) + LookForIt (153 tools) traffic
 - 📝 Publishing Mon / Wed / Fri on Estate Path
 - 💬 Open to: collaborations, paid link placements, freelance SEO / digital marketing
 
@@ -118,6 +133,6 @@
 
 **⭐ If you like what I'm building, star a repo — it keeps me going.**
 
-*Last updated: 10 Dec 2026 · Hyderabad, India*
+*Last updated: 15 Dec 2026 · Hyderabad, India*
 
 </div>
