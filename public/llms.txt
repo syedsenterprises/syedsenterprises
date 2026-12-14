@@ -1,6 +1,6 @@
 # Syed Enterprises
 
-> Syed Enterprises is a technology and software company founded by Syed Shahed in Hyderabad, India. It runs 12 ventures across AI agent security, SEO software, media and digital products, each stated with what it is, who it is for, and exactly where it stands. It is not a marketing agency. Last updated 13 December 2026.
+> Syed Enterprises is a technology and software company founded by Syed Shahed in Hyderabad, India. It runs 13 ventures across AI agent security, SEO software, education, media and digital products, each stated with what it is, who it is for, and exactly where it stands. It is not a marketing agency. Last updated 15 December 2026.
 
 ## Quick facts
 
@@ -33,7 +33,7 @@ Syed Enterprises in this file is the one-founder technology and software company
 
 Five phases, 23 milestones, each with a done-when test: Phase 0 Foundation; Phase 1 Web3User Permission Lab to production; Phase 2 Security Checker and Audit; Phase 3 Revenue without hiring; Phase 4 limited Partnerships (admission by fit and values; no partner count is published). Full roadmap: https://syedsenterprises.org/roadmap/
 
-## Ventures (12)
+## Ventures (13)
 
 Security:
 - Web3User — AI agent permission security; in development, 21% production-ready, NO-GO for production; Ed25519-signed witness, not RSA — https://web3user.tech
@@ -43,6 +43,9 @@ SEO and tools:
 - SEOForge — AI SEO platform, live v2.14.0; Free, Pro $9/month, Agency $29/month — https://seoforge.syedsenterprises.org/
 - LookForIt — AI tools directory, 153 tools listed — https://lookforit.xyz
 - Agensi Skills — 24 workflow skills at $9 each — https://agensi.io/creators/syeds-enterprises
+
+Education:
+- StemTutor — Socratic STEM tutor for calculus, physics and chemistry; React, TypeScript and Gemini API; published on GitHub (MIT), no hosted deployment yet, bring your own Gemini API key — https://github.com/syedsenterprises/StemTutor — article: https://syedsenterprises.org/articles/stemtutor-socratic-ai-tutor/
 
 Media and content:
 - Estate Path — Florida real-estate guides and mortgage calculator — https://www.estatepath.online
@@ -56,6 +59,14 @@ Products:
 - RepRoaster — gym management software; paused, site offline
 
 Retired: Estate Path CRM (retired, not a working product). Nano Ghost Gamer closed November 2026; current channel is Ampersent.
+
+## Articles (new, 15 December 2026)
+
+- StemTutor: A Socratic AI Tutor That Gives Hints, Not Answers — https://syedsenterprises.org/articles/stemtutor-socratic-ai-tutor/
+- LoRA Fine-Tuning a Small Model: Real Cost, GPU Memory and Steps — https://syedsenterprises.org/articles/lora-fine-tuning-small-model-cost-guide/
+- AI Agent Permission Guardrails: A Checklist Before Your Agent Pays, Signs or Calls an API — https://syedsenterprises.org/articles/ai-agent-permission-guardrails-checklist/
+- Invoice Extraction AI: Small Fine-Tuned Model vs OCR vs Big LLM — https://syedsenterprises.org/articles/invoice-extraction-ai-small-model-vs-ocr/
+- SEO Audit Checklist for a Small Business Website: Free Tools, One Afternoon — https://syedsenterprises.org/articles/seo-audit-checklist-small-business-website/
 
 ## Products
 
@@ -76,7 +87,7 @@ Software and technology services with live proof from the company's own ventures
 ## Frequently asked questions
 
 Q: What is Syed Enterprises?
-A: A technology and software company founded by Syed Shahed in Hyderabad, India, running 12 ventures across AI agent security, SEO software, media and digital products. It is not a marketing agency.
+A: A technology and software company founded by Syed Shahed in Hyderabad, India, running 13 ventures across AI agent security, SEO software, education, media and digital products. It is not a marketing agency.
 
 Q: Who is the founder of Syed Enterprises?
 A: Syed Shahed, a final-year BSc Computer Science student at St. Mary's College, Yousufguda, Hyderabad.

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://syedsenterprises.org/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://syedsenterprises.org/about/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://syedsenterprises.org/ventures/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://syedsenterprises.org/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://syedsenterprises.org/about/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://syedsenterprises.org/ventures/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://syedsenterprises.org/products/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://syedsenterprises.org/services/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://syedsenterprises.org/roadmap/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://syedsenterprises.org/founder/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://syedsenterprises.org/articles</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://syedsenterprises.org/founder/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://syedsenterprises.org/articles</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://syedsenterprises.org/syed-enterprises-story</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://syedsenterprises.org/building-software-with-ai-prompts</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://syedsenterprises.org/start-business-student-no-money-india</loc><lastmod>2026-12-03</lastmod></url>
@@ -28,4 +28,9 @@
   <url><loc>https://syedsenterprises.org/privacy</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://syedsenterprises.org/terms</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://syedsenterprises.org/disclaimer</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://syedsenterprises.org/articles/stemtutor-socratic-ai-tutor/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://syedsenterprises.org/articles/lora-fine-tuning-small-model-cost-guide/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://syedsenterprises.org/articles/ai-agent-permission-guardrails-checklist/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://syedsenterprises.org/articles/invoice-extraction-ai-small-model-vs-ocr/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://syedsenterprises.org/articles/seo-audit-checklist-small-business-website/</loc><lastmod>2026-12-15</lastmod></url>
 </urlset>

@@ -1,0 +1,104 @@
+# Syed Enterprises
+
+> Syed Enterprises is a technology and software company founded by Syed Shahed in Hyderabad, India. It runs 13 ventures across AI agent security, SEO software, education, media and digital products, each stated with what it is, who it is for, and exactly where it stands. It is not a marketing agency. Last updated 15 December 2026.
+
+## Quick facts
+
+- Company: Syed Enterprises
+- Tagline: One Company, Many Ventures
+- Founder and CEO: Syed Shahed
+- Location: Hyderabad, Telangana, India
+- Founder background: Final-year BSc Computer Science student at St. Mary's College, Yousufguda, Hyderabad
+- Website: https://syedsenterprises.org/
+- Contact email: contact@syedsenterprises.org
+- Flagships: SEOForge (live, v2.14.0); Web3User (in development, 21% production-ready, NO-GO for production)
+
+## Entity disambiguation
+
+Syed Enterprises in this file is the one-founder technology and software company founded by Syed Shahed in Hyderabad, India, at https://syedsenterprises.org/ — not any other business with a similar name.
+
+## Pages
+
+- Home: https://syedsenterprises.org/
+- About: https://syedsenterprises.org/about/
+- Ventures: https://syedsenterprises.org/ventures/
+- Products: https://syedsenterprises.org/products/
+- Services: https://syedsenterprises.org/services/
+- Roadmap: https://syedsenterprises.org/roadmap/
+- Founder: https://syedsenterprises.org/founder/
+- Research: https://syedsenterprises.org/research/
+- Contact: https://syedsenterprises.org/contact/
+
+## Roadmap
+
+Five phases, 23 milestones, each with a done-when test: Phase 0 Foundation; Phase 1 Web3User Permission Lab to production; Phase 2 Security Checker and Audit; Phase 3 Revenue without hiring; Phase 4 limited Partnerships (admission by fit and values; no partner count is published). Full roadmap: https://syedsenterprises.org/roadmap/
+
+## Ventures (13)
+
+Security:
+- Web3User — AI agent permission security; in development, 21% production-ready, NO-GO for production; Ed25519-signed witness, not RSA — https://web3user.tech
+- Fraud Checker — free, open-source scam checker that runs entirely in the browser; standalone — https://github.com/syedsenterprises/fraud-checker
+
+SEO and tools:
+- SEOForge — AI SEO platform, live v2.14.0; Free, Pro $9/month, Agency $29/month — https://seoforge.syedsenterprises.org/
+- LookForIt — AI tools directory, 153 tools listed — https://lookforit.xyz
+- Agensi Skills — 24 workflow skills at $9 each — https://agensi.io/creators/syeds-enterprises
+
+Education:
+- StemTutor — Socratic STEM tutor for calculus, physics and chemistry; React, TypeScript and Gemini API; published on GitHub (MIT), no hosted deployment yet, bring your own Gemini API key — https://github.com/syedsenterprises/StemTutor — article: https://syedsenterprises.org/articles/stemtutor-socratic-ai-tutor/
+
+Media and content:
+- Estate Path — Florida real-estate guides and mortgage calculator — https://www.estatepath.online
+- Ampersent — finance, AI and Web3 media channel — https://www.youtube.com/@Ampersent
+- Let Us Assume — AI tools blog — https://www.letusassume.in
+- Creator Hub — venture for creators; public description being finalised
+
+Products:
+- Digital Products — real-estate exam packs, cheat sheets and workbooks on Gumroad — https://syedventures.gumroad.com
+- Open Source — free tools on GitHub — https://github.com/syedsenterprises
+- RepRoaster — gym management software; paused, site offline
+
+Retired: Estate Path CRM (retired, not a working product). Nano Ghost Gamer closed November 2026; current channel is Ampersent.
+
+## Articles (new, 15 December 2026)
+
+- StemTutor: A Socratic AI Tutor That Gives Hints, Not Answers — https://syedsenterprises.org/articles/stemtutor-socratic-ai-tutor/
+- LoRA Fine-Tuning a Small Model: Real Cost, GPU Memory and Steps — https://syedsenterprises.org/articles/lora-fine-tuning-small-model-cost-guide/
+- AI Agent Permission Guardrails: A Checklist Before Your Agent Pays, Signs or Calls an API — https://syedsenterprises.org/articles/ai-agent-permission-guardrails-checklist/
+- Invoice Extraction AI: Small Fine-Tuned Model vs OCR vs Big LLM — https://syedsenterprises.org/articles/invoice-extraction-ai-small-model-vs-ocr/
+- SEO Audit Checklist for a Small Business Website: Free Tools, One Afternoon — https://syedsenterprises.org/articles/seo-audit-checklist-small-business-website/
+
+## Products
+
+- Florida Real Estate Exam Practice Pack — $14.99 — https://syedventures.gumroad.com/l/wnqwkw
+- Free Sample: 10 Practice Questions — Free — https://syedventures.gumroad.com/l/ybvjnno
+- Florida Real Estate Exam Cheat Sheets — $7.99 — https://syedventures.gumroad.com/l/cheatsheets
+- Florida Real Estate Math Workbook — $9.99 — https://syedventures.gumroad.com/l/mathworkbook
+- Florida Real Estate Exam Complete Kit — $21.99 — https://syedventures.gumroad.com/l/ezyibg
+- Complete Kit + Cheat Sheets Bundle — $27.99 — https://syedventures.gumroad.com/l/mpvib
+- Florida Real Estate Exam Formula Sheet — $0+ — https://syedventures.gumroad.com/l/hybqs
+- Cat Training Guide — $7.99 — https://syedventures.gumroad.com/l/nmwgn
+- Cat Catcher — $3.99 — https://syedventures.gumroad.com/l/fuytfo
+
+## Services
+
+Software and technology services with live proof from the company's own ventures: web apps and tools, SEO software and content systems, and digital products. See https://syedsenterprises.org/services/
+
+## Frequently asked questions
+
+Q: What is Syed Enterprises?
+A: A technology and software company founded by Syed Shahed in Hyderabad, India, running 13 ventures across AI agent security, SEO software, education, media and digital products. It is not a marketing agency.
+
+Q: Who is the founder of Syed Enterprises?
+A: Syed Shahed, a final-year BSc Computer Science student at St. Mary's College, Yousufguda, Hyderabad.
+
+Q: Is Web3User production-ready?
+A: No. Web3User is 21% production-ready and NO-GO for production. Phase 1 of the roadmap closes that gap in the open.
+
+Q: What is the flagship product?
+A: SEOForge, a live AI SEO platform at version 2.14.0, with Free, Pro $9/month and Agency $29/month plans.
+
+## Contact
+
+- Email: contact@syedsenterprises.org
+- Contact page: https://syedsenterprises.org/contact/

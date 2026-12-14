@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if(location.hostname==='www.syedsenterprises.org'){location.replace('https://syedsenterprises.org'+location.pathname+location.search+location.hash);}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice Extraction AI: Small Fine-Tuned Model vs OCR vs Big LLM</title>
+<meta name="description" content="Invoice data extraction compared honestly: template OCR, cloud document AI, a big LLM, and a small fine-tuned model. Cost, accuracy, hallucination risk and when each wins.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://syedsenterprises.org/articles/invoice-extraction-ai-small-model-vs-ocr/">
+<meta property="og:title" content="Invoice Extraction AI: Small Fine-Tuned Model vs OCR vs Big LLM">
+<meta property="og:description" content="Invoice data extraction compared honestly: template OCR, cloud document AI, a big LLM, and a small fine-tuned model. Cost, accuracy, hallucination risk and when each wins.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://syedsenterprises.org/articles/invoice-extraction-ai-small-model-vs-ocr/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Invoice Extraction AI: Small Fine-Tuned Model vs OCR vs Big LLM">
+<meta name="twitter:description" content="Invoice data extraction compared honestly: template OCR, cloud document AI, a big LLM, and a small fine-tuned model. Cost, accuracy, hallucination risk and when each wins.">
+<meta name="author" content="Syed Shahed">
+<meta name="theme-color" content="#f8f7f3">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/site.css">
+<style>.art-table{width:100%;border-collapse:collapse;margin:1.2em 0;font-size:.95em}.art-table th,.art-table td{border:1px solid #d8d2c4;padding:.55em .7em;text-align:left;vertical-align:top}.art-table th{background:#1d2536;color:#f8f7f3}.art-table tr:nth-child(even) td{background:#f1eee6}</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Invoice Extraction AI: Small Fine-Tuned Model vs OCR vs Big LLM",
+   "description": "Invoice data extraction compared honestly: template OCR, cloud document AI, a big LLM, and a small fine-tuned model. Cost, accuracy, hallucination risk and when each wins.",
+   "datePublished": "2026-12-15",
+   "dateModified": "2026-12-15",
+   "author": {
+    "@type": "Person",
+    "name": "Syed Shahed",
+    "url": "https://syedsenterprises.org/founder/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "Syed Enterprises",
+    "url": "https://syedsenterprises.org/"
+   },
+   "mainEntityOfPage": "https://syedsenterprises.org/articles/invoice-extraction-ai-small-model-vs-ocr/"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is a small fine-tuned model accurate enough for invoice extraction?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For one narrow, consistent format it can be. Our Qwen2.5-0.5B LoRA model scored 99.5% then 99.8% on our evaluation and passed 8 of 8 unseen-invoice checks, but that is a small test. Judge any model on your own held-out invoices, field by field."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "OCR or LLM for invoice processing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Template OCR is cheapest and accurate on fixed layouts but breaks on new formats. A big LLM handles varied, messy documents with no training data but costs more per page and can hallucinate fields, so schema and arithmetic validation are essential."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I stop an extraction model inventing invoice totals?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Validate in code: enforce a strict schema, check that line items sum to the subtotal and tax and total agree, route failures to human review, and detect duplicate invoice numbers before payment."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "When does cloud document AI make sense?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For standard business documents at scale, when per-page pricing is acceptable and sending documents to a cloud provider is allowed. Services return structured fields and confidence scores without you training anything."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://syedsenterprises.org/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Articles",
+     "item": "https://syedsenterprises.org/articles"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Invoice Extraction AI: Small Fine-Tuned Model vs OCR vs Big LLM",
+     "item": "https://syedsenterprises.org/articles/invoice-extraction-ai-small-model-vs-ocr/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="site-head"><div class="container"><div class="head-pill">
+<a class="brand" href="/" aria-label="Syed Enterprises, home">
+<span class="brand-mark" aria-hidden="true">S</span>
+<span><span class="brand-name">Syed Enterprises</span><br><span class="brand-sub">One company, many ventures</span></span>
+</a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+<nav class="main-nav" id="main-nav" aria-label="Main">
+<a href="/ventures/">Ventures</a>
+<a href="/products/">Products</a>
+<a href="/services/">Services</a>
+<a href="/roadmap/">Roadmap</a>
+<a href="/founder/">Founder</a>
+<a href="/about/">About</a>
+<a href="/research/">Research</a>
+<a href="/contact/">Contact</a>
+</nav>
+</div></div></header>
+<main>
+<section class="section"><div class="container"><div class="prose">
+<p class="crumb"><a href="/">Syed Enterprises</a> &nbsp;/&nbsp; <a href="/articles">Articles</a> &nbsp;/&nbsp; AI engineering</p>
+<h1>Invoice Extraction AI: Small Fine-Tuned Model vs OCR vs Big LLM</h1>
+<p class="lead">Every invoice extraction demo looks perfect. Production is where formats multiply, scans degrade and a model quietly invents a total. Here is how the four real options compare, including the small model we trained ourselves.</p>
+<p class="byline">By Syed Shahed, Founder &amp; CEO, Syed Enterprises, 15 December 2026, 4 min read</p>
+
+<div class="note-box"><h2>In short</h2><p>Fixed formats at huge volume: template OCR. Varied formats with no training data: a big LLM with strict schema validation. One narrow, repeated extraction task: a small fine-tuned model can be the cheapest accurate option &mdash; if you evaluate it honestly and validate every field in code.</p></div>
+<h2>The four options</h2>
+<h3>1. Template OCR</h3>
+<p>Classic OCR plus per-vendor templates is the cheapest per page and extremely accurate on layouts it was built for. Its weakness is variety: hundreds of vendors means hundreds of templates, and every redesign breaks one. It returns text, not understanding, so table structure and field meaning are your problem.</p>
+<h3>2. Cloud document AI</h3>
+<p>Managed services such as <a href="https://aws.amazon.com/textract/">Amazon Textract</a> understand invoices, tables and key-value pairs natively and return confidence scores. You pay per page, your documents leave your infrastructure, and unusual formats still need a review path. For standard business documents at scale, this is often the pragmatic default.</p>
+<h3>3. A big LLM with a schema</h3>
+<p>A frontier model handles messy, varied documents with no training data and can reason about context. The risks are cost per page, latency, and fluent hallucination: a wrong total formatted exactly like a right one. Mitigations are non-negotiable &mdash; strict JSON schema, arithmetic checks (line items must sum to the total), and human review for anything that fails validation.</p>
+<h3>4. A small fine-tuned model</h3>
+<p>Train a 0.5B&ndash;1.5B model on your exact extraction format and it can run cheaply, privately and fast. The catch is scope: it learns <em>your</em> fields and <em>your</em> formats, and it needs representative training examples plus a held-out test you trust.</p>
+<table class="art-table"><thead><tr><th>Approach</th><th>Best for</th><th>Main risk</th><th>Cost shape</th></tr></thead><tbody>
+<tr><td>Template OCR</td><td>Fixed layouts, huge volume</td><td>Breaks on new formats</td><td>Lowest per page, high template upkeep</td></tr>
+<tr><td>Cloud document AI</td><td>Standard invoices at scale</td><td>Per-page fees, data leaves your walls</td><td>Predictable per page</td></tr>
+<tr><td>Big LLM</td><td>Varied, messy, low volume</td><td>Hallucinated fields, variable cost</td><td>Per token, grows with retries</td></tr>
+<tr><td>Small fine-tuned model</td><td>One narrow repeated task</td><td>Narrow scope, needs training data</td><td>Cheap inference after training</td></tr>
+</tbody></table>
+<h2>What our own small model did</h2>
+<p>We fine-tuned a Qwen2.5-0.5B model with LoRA for invoice extraction and published it. On our evaluation it scored 99.5% on the first run and 99.8% after a retrain, and it passed 8 of 8 checks on an unseen invoice.</p>
+<p>Now the honest reading of that paragraph. Eight checks is a smoke test, not a benchmark. A narrow evaluation on formats resembling the training data will flatter any model. The number that matters for your invoices is accuracy on <em>your</em> held-out documents, field by field, with totals cross-checked arithmetically. Anyone quoting extraction accuracy without describing the test set &mdash; including us, if we ever do &mdash; should be asked for it. The training method and its real cost are covered in our <a href="/articles/lora-fine-tuning-small-model-cost-guide/">LoRA fine-tuning cost guide</a>.</p>
+<h2>The validation layer matters more than the model</h2>
+<ul>
+<li><strong>Schema first:</strong> reject any output that does not match the exact field types and formats you expect.</li>
+<li><strong>Arithmetic checks:</strong> line items sum to subtotal, tax matches the rate, total equals subtotal plus tax. Invoices are self-checking documents; use that.</li>
+<li><strong>Confidence routing:</strong> send low-confidence or failed-check documents to a human queue instead of guessing.</li>
+<li><strong>Duplicate detection:</strong> the same invoice number from the same vendor twice is a payment risk, not a data point.</li>
+<li><strong>Audit trail:</strong> keep the source document, the extracted fields and the validation result together.</li>
+</ul>
+<p>If extracted invoices feed payments, the extraction model is only half the system. The other half is permission control over whatever acts on the data, which is the subject of our <a href="/articles/ai-agent-permission-guardrails-checklist/">AI agent guardrails checklist</a>. Both projects sit on the <a href="/ventures/">ventures page</a> with their real statuses.</p>
+<h2>How to choose, in one paragraph</h2>
+<p>Count your formats and your volume. Few formats and high volume points to templates or cloud document AI. Many formats and low volume points to a big LLM behind heavy validation. One repeated task, privacy constraints or high volume of similar documents points to a small fine-tuned model &mdash; provided you will maintain its dataset and evaluation as formats drift. The wrong answer is picking based on a demo.</p>
+
+<h2>Frequently asked questions</h2>
+<div class="faq-list"><details class="faq-item"><summary class="faq-btn">Is a small fine-tuned model accurate enough for invoice extraction?<span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-panel-in"><p>For one narrow, consistent format it can be. Our Qwen2.5-0.5B LoRA model scored 99.5% then 99.8% on our evaluation and passed 8 of 8 unseen-invoice checks, but that is a small test. Judge any model on your own held-out invoices, field by field.</p></div></details><details class="faq-item"><summary class="faq-btn">OCR or LLM for invoice processing?<span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-panel-in"><p>Template OCR is cheapest and accurate on fixed layouts but breaks on new formats. A big LLM handles varied, messy documents with no training data but costs more per page and can hallucinate fields, so schema and arithmetic validation are essential.</p></div></details><details class="faq-item"><summary class="faq-btn">How do I stop an extraction model inventing invoice totals?<span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-panel-in"><p>Validate in code: enforce a strict schema, check that line items sum to the subtotal and tax and total agree, route failures to human review, and detect duplicate invoice numbers before payment.</p></div></details><details class="faq-item"><summary class="faq-btn">When does cloud document AI make sense?<span class="faq-icon" aria-hidden="true"></span></summary><div class="faq-panel-in"><p>For standard business documents at scale, when per-page pricing is acceptable and sending documents to a cloud provider is allowed. Services return structured fields and confidence scores without you training anything.</p></div></details></div>
+<h2>Read next</h2>
+<div class="next-grid"><a class="next-card" href="/articles/stemtutor-socratic-ai-tutor/"><b>StemTutor: A Socratic AI Tutor That Gives Hints, Not Answers</b><span>15 December 2026. StemTutor is a Socratic STEM tutor for calculus, physics and chemistry. It asks one guiding question at a time, needs your own Gemini API key, and has no hosted deployment yet.</span></a><a class="next-card" href="/articles/lora-fine-tuning-small-model-cost-guide/"><b>LoRA Fine-Tuning a Small Model: Real Cost, GPU Memory and Steps</b><span>15 December 2026. How much does LoRA fine-tuning a small language model actually cost? GPU memory maths, rank and dataset size guidance, and what we learned training 0.5B and 1.5B models.</span></a><a class="next-card" href="/articles/ai-agent-permission-guardrails-checklist/"><b>AI Agent Permission Guardrails: A Checklist Before Your Agent Pays, Signs or Calls an API</b><span>15 December 2026. A practical checklist for AI agent guardrails: policy checks outside the prompt, spend caps, allowlists, approvals, logging and a kill switch, before an agent moves money.</span></a></div>
+</div></div></section>
+</main>
+<footer class="site-foot"><div class="container">
+<p class="foot-word">Syed Enterprises</p>
+<div class="foot-grid">
+<div class="foot-col"><p class="foot-head">Ventures</p><ul>
+<li><a href="https://www.estatepath.online">Estate Path</a></li>
+<li><a href="https://lookforit.xyz">LookForIt</a></li>
+<li><a href="https://seoforge.syedsenterprises.org/">SEOForge</a></li>
+<li><a href="https://web3user.tech">Web3User</a></li>
+<li><a href="https://www.letusassume.in">Let Us Assume</a></li>
+</ul></div>
+<div class="foot-col"><p class="foot-head">More</p><ul>
+<li><a href="/articles">Articles</a></li>
+<li><a href="/research/">Research</a></li>
+<li><a href="/roadmap/">Roadmap</a></li>
+<li><a href="/products/">Products</a></li>
+<li><a href="/services/">Services</a></li>
+</ul></div>
+<div class="foot-col"><p class="foot-head">Contact</p><ul>
+<li><a href="mailto:syedsinterprises@gmail.com">syedsinterprises@gmail.com</a></li>
+<li><a href="https://github.com/syedsenterprises">GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/syedsenterprises">LinkedIn</a></li>
+<li><a href="https://www.kaggle.com/letusassume">Kaggle</a></li>
+<li><a href="https://www.youtube.com/@Ampersent">YouTube, Ampersent</a></li>
+<li><a href="https://www.facebook.com/syed.shahed.273196">Facebook</a></li>
+</ul></div>
+</div>
+<p class="foot-note">&copy; 2026 Syed Enterprises. Founded by Syed Shahed, Hyderabad, India. Every figure on this site is stated as it is: no invented metrics, no borrowed logos, no testimonials. <a href="/privacy">Privacy policy</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/disclaimer">Disclaimer</a>.</p>
+</div></footer>
+<button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script src="/site.js"></script>
+</body>
+</html>
