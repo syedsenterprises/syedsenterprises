@@ -139,7 +139,7 @@
 <h1>LoRA Fine-Tuning a Small Model: Real Cost, GPU Memory and Steps</h1>
 <p class="lead">Fine-tuning sounds like a data-centre job. With LoRA it is not: a small model can be adapted on one modest GPU, and the adapter file is often smaller than a phone photo. Here is the honest cost and memory maths.</p>
 <p class="byline">By Syed Shahed, Founder &amp; CEO, Syed Enterprises, 15 December 2026, 4 min read</p>
-<figure><img src="/images/lora-fine-tuning-small-model-cost-guide.jpg" alt="LoRA adapters fine-tuning a small language model on a GPU" width="1600" height="900" fetchpriority="high" style="width:100%;height:auto;border-radius:12px"></figure>
+<figure><img src="/images/lora-fine-tuning-small-model-cost-guide.jpg" alt="LoRA adapters fine-tuning a small language model on a GPU" width="1600" height="900" fetchpriority="high" style="width:100%;height:auto;border-radius:12px" decoding="async"></figure>
 
 
 <div class="note-box"><h2>In short</h2><p>LoRA freezes the base model and trains only small adapter matrices, so GPU memory is dominated by the frozen weights, not the training. For a 0.5B&ndash;1.5B model that means a few gigabytes, not a cluster. Your real costs are dataset quality and evaluation time, not compute.</p></div>
@@ -206,6 +206,6 @@
 <p class="foot-note">&copy; 2026 Syed Enterprises. Founded by Syed Shahed, Hyderabad, India. Every figure on this site is stated as it is: no invented metrics, no borrowed logos, no testimonials. <a href="/privacy">Privacy policy</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/disclaimer">Disclaimer</a>.</p>
 </div></footer>
 <button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-<script src="/site.js"></script>
+<script src="/site.js" defer></script>
 </body>
 </html>
