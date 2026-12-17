@@ -60,7 +60,7 @@ Media and content:
 - Creator Hub — venture for creators; public description being finalised
 
 Products:
-- Digital Products — real-estate exam packs, cheat sheets and workbooks on Gumroad — https://syedventures.gumroad.com
+- Digital Products — real-estate exam packs, cheat sheets and workbooks on Gumroad — https://syedsenterprises.gumroad.com
 - Open Source — free tools on GitHub — https://github.com/syedsenterprises
 - RepRoaster — gym management software; paused, site offline
 
@@ -91,15 +91,15 @@ Retired: Estate Path CRM (retired, not a working product). Nano Ghost Gamer clos
 
 ## Products
 
-- Florida Real Estate Exam Practice Pack — $14.99 — https://syedventures.gumroad.com/l/wnqwkw
-- Free Sample: 10 Practice Questions — Free — https://syedventures.gumroad.com/l/ybvjnno
-- Florida Real Estate Exam Cheat Sheets — $7.99 — https://syedventures.gumroad.com/l/cheatsheets
-- Florida Real Estate Math Workbook — $9.99 — https://syedventures.gumroad.com/l/mathworkbook
-- Florida Real Estate Exam Complete Kit — $21.99 — https://syedventures.gumroad.com/l/ezyibg
-- Complete Kit + Cheat Sheets Bundle — $27.99 — https://syedventures.gumroad.com/l/mpvib
-- Florida Real Estate Exam Formula Sheet — $0+ — https://syedventures.gumroad.com/l/hybqs
-- Cat Training Guide — $7.99 — https://syedventures.gumroad.com/l/nmwgn
-- Cat Catcher — $3.99 — https://syedventures.gumroad.com/l/fuytfo
+- Florida Real Estate Exam Practice Pack — $14.99 — https://syedsenterprises.gumroad.com/l/wnqwkw
+- Free Sample: 10 Practice Questions — Free — https://syedsenterprises.gumroad.com/l/ybvjnno
+- Florida Real Estate Exam Cheat Sheets — $7.99 — https://syedsenterprises.gumroad.com/l/cheatsheets
+- Florida Real Estate Math Workbook — $9.99 — https://syedsenterprises.gumroad.com/l/mathworkbook
+- Florida Real Estate Exam Complete Kit — $21.99 — https://syedsenterprises.gumroad.com/l/ezyibg
+- Complete Kit + Cheat Sheets Bundle — $27.99 — https://syedsenterprises.gumroad.com/l/mpvib
+- Florida Real Estate Exam Formula Sheet — $0+ — https://syedsenterprises.gumroad.com/l/hybqs
+- Cat Training Guide — $7.99 — https://syedsenterprises.gumroad.com/l/nmwgn
+- Cat Catcher — $3.99 — https://syedsenterprises.gumroad.com/l/fuytfo
 
 ## Services
 
