@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>if(location.hostname==='www.syedsenterprises.org'){location.replace('https://syedsenterprises.org'+location.pathname+location.search+location.hash);}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web3User Permission Lab: the working mind map | Syed Enterprises</title>
+<meta name="description" content="The whole Web3User Permission Lab on one map: architecture, policy rules, storage, cryptography, agent guardrails and honest production status. 21% production-ready, NO-GO for production.">
+<link rel="canonical" href="https://syedsenterprises.org/web3user-mind-map">
+<meta property="og:title" content="Web3User Permission Lab: the working mind map">
+<meta property="og:description" content="Architecture, policy rules, storage, cryptography, agent guardrails and honest status — one map. 21% production-ready, NO-GO for production.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Syed Enterprises">
+<meta property="og:url" content="https://syedsenterprises.org/web3user-mind-map">
+<meta property="og:image" content="https://syedsenterprises.org/images/web3user-logo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Web3User Permission Lab: the working mind map">
+<meta name="twitter:image" content="https://syedsenterprises.org/images/web3user-logo.jpg">
+<meta name="theme-color" content="#f8f7f3">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"Web3User Permission Lab: the working mind map","url":"https://syedsenterprises.org/web3user-mind-map","description":"The whole Web3User Permission Lab on one map: architecture, policy rules, storage, cryptography, agent guardrails and honest production status.","publisher":{"@type":"Organization","@id":"https://syedsenterprises.org/#organization","name":"Syed Enterprises","url":"https://syedsenterprises.org/","logo":{"@type":"ImageObject","url":"https://syedsenterprises.org/logo.png"}}}
+</script>
+<style>
+.map-wrap{max-width:1180px;margin:0 auto;padding:0 20px 70px}
+.map-hero{text-align:center;padding:44px 0 8px}
+.map-hero h1{font-family:var(--font-display,Georgia,serif);font-weight:400;font-size:clamp(2rem,4.5vw,3.4rem);line-height:1.08;margin:14px 0 10px}
+.map-hero .lead{max-width:720px;margin:0 auto;color:var(--color-ink-2,#444)}
+.status-pill{display:inline-block;margin-top:18px;padding:7px 16px;border:1.5px solid #b34700;border-radius:999px;color:#8a3600;background:#fff4e8;font-weight:600;font-size:.92rem}
+.center-node{display:flex;flex-direction:column;align-items:center;gap:10px;margin:38px auto 6px;text-align:center}
+.center-node img{width:132px;height:132px;border-radius:28px;object-fit:cover;box-shadow:0 14px 34px -12px rgba(10,30,60,.45);border:3px solid #0b2a4a}
+.center-node b{font-size:1.35rem}
+.center-node span{color:var(--color-muted,#666);max-width:560px}
+.branches{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px;position:relative}
+.branch{background:var(--color-paper-hi,#fff);border:1px solid var(--color-rule,#ddd);border-top:5px solid var(--c);border-radius:14px;padding:20px 20px 14px;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease;text-align:left;width:100%;font:inherit;color:inherit}
+.branch:hover,.branch:focus-visible{transform:translateY(-3px);box-shadow:0 16px 30px -18px rgba(10,30,60,.4);outline:none}
+.branch h2{font-size:1.12rem;margin:0 0 4px;display:flex;gap:9px;align-items:center}
+.branch .dot{width:13px;height:13px;border-radius:50%;background:var(--c);flex:none}
+.branch p{margin:6px 0 10px;color:var(--color-ink-2,#444);font-size:.95rem}
+.branch ul{margin:0;padding:0;list-style:none}
+.branch li{padding:6px 0 6px 18px;position:relative;border-top:1px dashed var(--color-rule,#e2e2e2);font-size:.93rem}
+.branch li::before{content:"";position:absolute;left:2px;top:14px;width:7px;height:7px;border-radius:50%;background:var(--c)}
+.branch li b{display:block}
+.branch li span{color:var(--color-muted,#666)}
+.branch .more{display:none}
+.branch.open .more{display:block}
+.branch .toggle{font-size:.85rem;font-weight:700;color:var(--c);margin-top:8px;display:inline-block}
+.map-foot{margin-top:40px;background:#0b2a4a;color:#eaf2fb;border-radius:16px;padding:28px;display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center}
+.map-foot h2{margin:0 0 6px;font-family:var(--font-display,Georgia,serif);font-weight:400}
+.map-foot p{margin:0;color:#c6d8ec;max-width:680px}
+.map-foot a{background:#ff7a1a;color:#14100c;font-weight:700;padding:13px 22px;border-radius:999px;text-decoration:none;white-space:nowrap}
+@media(max-width:900px){.branches{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.branches{grid-template-columns:1fr}.map-foot{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="site-head"><div class="container"><div class="head-pill">
+<a class="brand" href="/" aria-label="Syed Enterprises, home">
+<img class="brand-mark" src="/logo.png" alt="" width="44" height="44" style="width:44px;height:44px;border-radius:10px;object-fit:cover">
+<span><span class="brand-name">Syed Enterprises</span><br><span class="brand-sub">One company, many ventures</span></span>
+</a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+<nav class="main-nav" id="main-nav" aria-label="Main">
+<a href="/ventures/">Ventures</a><a href="/products/">Products</a><a href="/services/">Services</a><a href="/roadmap/">Roadmap</a><a href="/founder/">Founder</a><a href="/about/">About</a><a href="/research/">Research</a><a href="/contact/">Contact</a>
+</nav>
+</div></div></header>
+<main>
+<div class="map-wrap">
+  <div class="map-hero">
+    <p class="crumb"><a href="/">Syed Enterprises</a> &nbsp;/&nbsp; <a href="/ventures/">Ventures</a> &nbsp;/&nbsp; Web3User</p>
+    <h1>The Web3User working map</h1>
+    <p class="lead">One map for the whole Permission Lab — what it is, how a decision gets made, where the evidence lives, and exactly how far from production it honestly is. Tap any branch to open it.</p>
+    <span class="status-pill">Honest status: 21% production-ready · NO-GO for production · restricted beta only</span>
+  </div>
+
+  <div class="center-node">
+    <img src="/images/web3user-logo.jpg" alt="Web3User shield and key logo" width="640" height="640">
+    <b>Web3User Permission Lab</b>
+    <span>An off-chain decision engine that checks every agent and wallet action against owner-approved policy — before it executes, not after.</span>
+  </div>
+
+  <div class="branches" id="branches"></div>
+
+  <div class="map-foot">
+    <div>
+      <h2>Read the real thing</h2>
+      <p>Code, tests and the honest status page live on web3user.tech and GitHub. No invented metrics, no borrowed audit claims — the number moves only when gates close.</p>
+    </div>
+    <a href="https://web3user.tech">web3user.tech →</a>
+  </div>
+</div>
+</main>
+<footer class="site-foot"><div class="container">
+<p class="foot-word">Syed Enterprises</p>
+<p class="foot-note">© 2026 Syed Enterprises. Founded by Syed Shahed, Hyderabad, India. Every figure on this site is stated as it is: no invented metrics, no borrowed logos, no testimonials. <a href="/privacy">Privacy policy</a> · <a href="/terms">Terms</a> · <a href="/disclaimer">Disclaimer</a>.</p>
+</div></footer>
+<script>
+var BRANCHES=[
+ {c:"#0e7c86",t:"1 · Core Architecture & Scope",d:"What Web3User is — and what it deliberately is not.",items:[
+  ["Off-chain decision engine","Policy checks run in software, not in a smart contract."],
+  ["TypeScript SDK","Developers embed the check where actions are created."],
+  ["Wallet middleware","Sits between an app or agent and the signing step."],
+  ["For AI agents + dApps","Any actor that can move value gets the same gate.",1],
+  ["Not custody, not a chain","It never holds keys or funds; it says yes, no, or ask.",1]]},
+ {c:"#e4572e",t:"2 · Transaction & Policy Rules",d:"The rules an action must pass before it is allowed.",items:[
+  ["ERC-20 calldata validation","Decodes what a transfer really does before approving it."],
+  ["Least-privilege scoping","An agent gets the smallest permission that does the job."],
+  ["Per-action maximums","Hard caps on any single action."],
+  ["Cumulative budgets","Spending limits across a window, not just per call.",1],
+  ["Allowlists","Only approved destinations, tokens and contracts.",1],
+  ["Approval gates","High-risk actions stop and wait for the owner.",1]]},
+ {c:"#5b5bd6",t:"3 · Persistence & Storage Boundaries",d:"Where decisions and evidence are kept — and fenced.",items:[
+  ["SQLite + Write-Ahead Logging","Durable local store for decisions and replay protection."],
+  ["Replay prevention","A used approval cannot be spent twice."],
+  ["Witness evidence","Every decision leaves a signed, checkable record."],
+  ["Storage boundaries","What the Lab stores vs what stays with the owner.",1]]},
+ {c:"#b8860b",t:"4 · Security & Cryptography",d:"How the Lab proves a decision was really made.",items:[
+  ["Ed25519 signing","Witness records are signed, not just logged."],
+  ["Containerised verification","Tests run in a clean, repeatable harness."],
+  ["Security-focused tests","Adversarial cases are part of the suite, not an afterthought."],
+  ["Key ceremony — open","Air-gapped key ceremony is still an open blocker.",1]]},
+ {c:"#1d8a4e",t:"5 · Agent Security & Guardrails",d:"The threats this exists to stop.",items:[
+  ["Excessive agency","An agent doing more than its owner ever approved."],
+  ["Tool poisoning","Malicious tool output steering an agent's actions."],
+  ["Policy outside the prompt","Rules the model cannot talk its way around."],
+  ["Audit trail","Every allowed and denied action, reviewable.",1],
+  ["Kill switch","Owner can stop the agent, not just advise it.",1]]},
+ {c:"#c2185b",t:"6 · Production Readiness Status",d:"The honest number, and what moves it.",items:[
+  ["21% production-ready","External figure. It stands until gates close."],
+  ["Production: NO-GO","Unrestricted production is not approved today."],
+  ["Restricted beta","Design-partner beta is conditional on Stage A gates."],
+  ["Independent audit — open","No external audit yet; tests are not an audit.",1],
+  ["Next gates","Hardened data layer, live storage proof, soak + restore drills, then audit.",1]]}
+];
+var wrap=document.getElementById("branches");
+BRANCHES.forEach(function(b){
+  var el=document.createElement("button");
+  el.className="branch"; el.style.setProperty("--c",b.c);
+  el.setAttribute("aria-expanded","false");
+  var lis=b.items.map(function(i){return '<li class="'+(i[2]?"more":"")+'"><b>'+i[0]+"</b><span>"+i[1]+"</span></li>"}).join("");
+  el.innerHTML='<h2><span class="dot"></span>'+b.t+"</h2><p>"+b.d+"</p><ul>"+lis+'</ul><span class="toggle">Open branch +</span>';
+  el.addEventListener("click",function(){
+    var open=el.classList.toggle("open");
+    el.setAttribute("aria-expanded",open);
+    el.querySelector(".toggle").textContent=open?"Close branch −":"Open branch +";
+  });
+  wrap.appendChild(el);
+});
+var toggle=document.querySelector(".nav-toggle"),nav=document.getElementById("main-nav");
+if(toggle&&nav){toggle.addEventListener("click",function(){var o=nav.classList.toggle("open");toggle.setAttribute("aria-expanded",o);});}
+</script>
+</body>
+</html>
