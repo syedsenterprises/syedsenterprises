@@ -28,6 +28,12 @@ Syed Enterprises in this file is the one-founder technology and software company
 - Founder: https://syedsenterprises.org/founder/
 - Research: https://syedsenterprises.org/research/
 - Contact: https://syedsenterprises.org/contact/
+- Articles index: https://syedsenterprises.org/articles
+- Research: Graph-First Coding Agent for Gemma 4 E4B — https://syedsenterprises.org/research/gemma-4-developer-agent
+- Research: Hyderabad Air Quality 2015 to 2020: Seasonal Trends — https://syedsenterprises.org/research/hyderabad-aqi-2015-2020
+- Privacy: https://syedsenterprises.org/privacy
+- Terms: https://syedsenterprises.org/terms
+- Disclaimer: https://syedsenterprises.org/disclaimer
 
 ## Roadmap
 
