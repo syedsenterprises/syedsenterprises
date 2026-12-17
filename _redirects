@@ -1,0 +1,19 @@
+# /articles/ URLs served the homepage through the SPA fallback; the real
+# articles live at the root slugs.
+/articles/first-20-dollars-online /first-20-dollars-online 301
+/articles/first-20-dollars-online.html /first-20-dollars-online 301
+/articles/building-software-with-ai-prompts /building-software-with-ai-prompts 301
+/articles/building-software-with-ai-prompts.html /building-software-with-ai-prompts 301
+/articles/syed-enterprises-story /syed-enterprises-story 301
+/articles/syed-enterprises-story.html /syed-enterprises-story 301
+/articles/start-business-student-no-money-india /start-business-student-no-money-india 301
+/articles/start-business-student-no-money-india.html /start-business-student-no-money-india 301
+# how-i-started-my-business-at-15 was never built as an article (no file,
+# no link, not in the sitemap), so its /articles/ URL goes to the index.
+/articles/how-i-started-my-business-at-15 /articles 301
+/articles/how-i-started-my-business-at-15.html /articles 301
+# Superseded research pages, replaced by the developer-agent and AQI pages.
+/research/gemma-4-coding-agent /research/gemma-4-developer-agent 301
+/research/gemma-4-coding-agent.html /research/gemma-4-developer-agent 301
+/research/hyderabad-air-quality /research/hyderabad-aqi-2015-2020 301
+/research/hyderabad-air-quality.html /research/hyderabad-aqi-2015-2020 301

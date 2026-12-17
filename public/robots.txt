@@ -29,4 +29,19 @@ Disallow: /blog/
 User-agent: Google-Extended
 Allow: /
 
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
 Sitemap: https://syedsenterprises.org/sitemap.xml

@@ -10,7 +10,7 @@
 - Location: Hyderabad, Telangana, India
 - Founder background: Final-year BSc Computer Science student at St. Mary's College, Yousufguda, Hyderabad
 - Website: https://syedsenterprises.org/
-- Contact email: contact@syedsenterprises.org
+- Contact email: syedsinterprises@gmail.com
 - Flagships: SEOForge (live, v2.14.0); Web3User (in development, 21% production-ready, NO-GO for production)
 
 ## Entity disambiguation
@@ -115,5 +115,5 @@ A: SEOForge, a live AI SEO platform at version 2.14.0, with Free, Pro $9/month a
 
 ## Contact
 
-- Email: contact@syedsenterprises.org
+- Email: syedsinterprises@gmail.com
 - Contact page: https://syedsenterprises.org/contact/
