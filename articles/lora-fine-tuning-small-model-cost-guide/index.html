@@ -5,12 +5,13 @@
 <script>if(location.hostname==='www.syedsenterprises.org'){location.replace('https://syedsenterprises.org'+location.pathname+location.search+location.hash);}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LoRA Fine-Tuning a Small Model: Real Cost, GPU Memory and Steps</title>
-<meta name="description" content="How much does LoRA fine-tuning a small language model actually cost? GPU memory maths, rank and dataset size guidance, and what we learned training 0.5B and 1.5B models.">
+<meta name="description" content="What does LoRA fine-tuning a small model actually cost? GPU memory maths, rank and dataset guidance, and lessons from training 0.5B and 1.5B models.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://syedsenterprises.org/articles/lora-fine-tuning-small-model-cost-guide/">
 <meta property="og:title" content="LoRA Fine-Tuning a Small Model: Real Cost, GPU Memory and Steps">
-<meta property="og:description" content="How much does LoRA fine-tuning a small language model actually cost? GPU memory maths, rank and dataset size guidance, and what we learned training 0.5B and 1.5B models.">
+<meta property="og:description" content="What does LoRA fine-tuning a small model actually cost? GPU memory maths, rank and dataset guidance, and lessons from training 0.5B and 1.5B models.">
 <meta property="og:type" content="article">
+<meta property="og:site_name" content="Syed Enterprises">
 <meta property="og:url" content="https://syedsenterprises.org/articles/lora-fine-tuning-small-model-cost-guide/">
 <meta property="og:image" content="https://syedsenterprises.org/images/lora-fine-tuning-small-model-cost-guide.jpg">
 <meta property="og:image:width" content="1600">
@@ -20,7 +21,7 @@
 <meta name="twitter:image" content="https://syedsenterprises.org/images/lora-fine-tuning-small-model-cost-guide.jpg">
 <meta name="twitter:image:alt" content="LoRA adapters fine-tuning a small language model on a GPU">
 <meta name="twitter:title" content="LoRA Fine-Tuning a Small Model: Real Cost, GPU Memory and Steps">
-<meta name="twitter:description" content="How much does LoRA fine-tuning a small language model actually cost? GPU memory maths, rank and dataset size guidance, and what we learned training 0.5B and 1.5B models.">
+<meta name="twitter:description" content="What does LoRA fine-tuning a small model actually cost? GPU memory maths, rank and dataset guidance, and lessons from training 0.5B and 1.5B models.">
 <meta name="author" content="Syed Shahed">
 <meta name="theme-color" content="#f8f7f3">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
@@ -35,7 +36,7 @@
   {
    "@type": "Article",
    "headline": "LoRA Fine-Tuning a Small Model: Real Cost, GPU Memory and Steps",
-   "description": "How much does LoRA fine-tuning a small language model actually cost? GPU memory maths, rank and dataset size guidance, and what we learned training 0.5B and 1.5B models.",
+   "description": "What does LoRA fine-tuning a small model actually cost? GPU memory maths, rank and dataset guidance, and lessons from training 0.5B and 1.5B models.",
    "datePublished": "2026-12-15",
    "dateModified": "2026-12-15",
    "author": {
