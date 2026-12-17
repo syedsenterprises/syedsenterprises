@@ -1,6 +1,6 @@
 # Syed Enterprises
 
-> Syed Enterprises is a technology and software company founded by Syed Shahed in Hyderabad, India. It runs 13 ventures across AI agent security, SEO software, education, media and digital products, each stated with what it is, who it is for, and exactly where it stands. It is not a marketing agency. Last updated 15 December 2026.
+> Syed Enterprises is a technology and software company founded by Syed Shahed in Hyderabad, India. It runs 13 ventures across AI agent security, SEO software, education, media and digital products, each stated with what it is, who it is for, and exactly where it stands. It is not a marketing agency. Last updated 17 December 2026.
 
 ## Quick facts
 
@@ -60,13 +60,28 @@ Products:
 
 Retired: Estate Path CRM (retired, not a working product). Nano Ghost Gamer closed November 2026; current channel is Ampersent.
 
-## Articles (new, 15 December 2026)
+## Articles
 
 - StemTutor: A Socratic AI Tutor That Gives Hints, Not Answers — https://syedsenterprises.org/articles/stemtutor-socratic-ai-tutor/
 - LoRA Fine-Tuning a Small Model: Real Cost, GPU Memory and Steps — https://syedsenterprises.org/articles/lora-fine-tuning-small-model-cost-guide/
 - AI Agent Permission Guardrails: A Checklist Before Your Agent Pays, Signs or Calls an API — https://syedsenterprises.org/articles/ai-agent-permission-guardrails-checklist/
 - Invoice Extraction AI: Small Fine-Tuned Model vs OCR vs Big LLM — https://syedsenterprises.org/articles/invoice-extraction-ai-small-model-vs-ocr/
 - SEO Audit Checklist for a Small Business Website: Free Tools, One Afternoon — https://syedsenterprises.org/articles/seo-audit-checklist-small-business-website/
+
+- Syed Enterprises: One Student, Eleven Ventures, and an Honest $20 — https://syedsenterprises.org/syed-enterprises-story
+- How to Build Software with AI Prompts as a Student, The Real Workflow — https://syedsenterprises.org/building-software-with-ai-prompts
+- How to Start a Business as a Student in India with No Money, A ₹0 Playbook — https://syedsenterprises.org/start-business-student-no-money-india
+- Building SEOForge: an AI SEO platform, from idea to live product — https://syedsenterprises.org/building-seoforge-ai-seo-platform
+- Making your first $20 on the internet: what actually worked — https://syedsenterprises.org/first-20-dollars-online
+- Pitching Web3User to 56 investors: what I learned — https://syedsenterprises.org/pitching-web3user-investors
+- I paid ₹829 for a credit card that never existed — https://syedsenterprises.org/digicards-fee-first-card-scam
+- Running three websites on $0 hosting — https://syedsenterprises.org/three-websites-zero-budget
+- Kaggle competitions as a student, on one laptop — https://syedsenterprises.org/kaggle-competitions-student
+- What Is Generative Engine Optimization (GEO)? A Beginner's Guide — https://syedsenterprises.org/what-is-generative-engine-optimization-geo
+- How to Get Cited by ChatGPT and Google AI Overviews: A Practical Checklist — https://syedsenterprises.org/how-to-get-cited-by-chatgpt-ai-overviews
+- Free AI Tools for Indian Students in 2026: What Is Actually Free Right Now — https://syedsenterprises.org/free-ai-tools-indian-students-2026
+- Reddit for SEO: Is It Worth It for a Small Website in 2026? — https://syedsenterprises.org/reddit-for-seo-small-website-2026
+- Google December 2026 Core Update: What Small Website Owners Should Do Now — https://syedsenterprises.org/google-december-2026-core-update
 
 ## Products
 
