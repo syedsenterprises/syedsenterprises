@@ -11,7 +11,7 @@
 <meta property="og:title" content="LoRA Fine-Tuning a Small Model: Real Cost, GPU Memory and Steps">
 <meta property="og:description" content="What does LoRA fine-tuning a small model actually cost? GPU memory maths, rank and dataset guidance, and lessons from training 0.5B and 1.5B models.">
 <meta property="og:type" content="article">
-<meta property="og:site_name" content="Syed Enterprises">
+<meta property="og:site_name" content="Syeds Enterprises">
 <meta property="og:url" content="https://syedsenterprises.org/articles/lora-fine-tuning-small-model-cost-guide/">
 <meta property="og:image" content="https://syedsenterprises.org/images/lora-fine-tuning-small-model-cost-guide.jpg">
 <meta property="og:image:width" content="1600">
@@ -48,7 +48,7 @@
    "publisher": {
     "@type": "Organization",
     "@id": "https://syedsenterprises.org/#organization",
-    "name": "Syed Enterprises",
+    "name": "Syeds Enterprises",
     "url": "https://syedsenterprises.org/",
     "logo": {"@type": "ImageObject", "url": "https://syedsenterprises.org/logo.png"}
    },
@@ -121,9 +121,9 @@
 </head>
 <body>
 <header class="site-head"><div class="container"><div class="head-pill">
-<a class="brand" href="/" aria-label="Syed Enterprises, home">
+<a class="brand" href="/" aria-label="Syeds Enterprises, home">
 <img class="brand-mark" src="/logo.png" alt="" width="44" height="44" style="width:44px;height:44px;border-radius:10px;object-fit:cover">
-<span><span class="brand-name">Syed Enterprises</span><br><span class="brand-sub">One company, many ventures</span></span>
+<span><span class="brand-name">Syeds Enterprises</span><br><span class="brand-sub">One company, many ventures</span></span>
 </a>
 <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
 <nav class="main-nav" id="main-nav" aria-label="Main">
@@ -139,10 +139,10 @@
 </div></div></header>
 <main>
 <section class="section"><div class="container"><div class="prose">
-<p class="crumb"><a href="/">Syed Enterprises</a> &nbsp;/&nbsp; <a href="/articles">Articles</a> &nbsp;/&nbsp; AI engineering</p>
+<p class="crumb"><a href="/">Syeds Enterprises</a> &nbsp;/&nbsp; <a href="/articles">Articles</a> &nbsp;/&nbsp; AI engineering</p>
 <h1>LoRA Fine-Tuning a Small Model: Real Cost, GPU Memory and Steps</h1>
 <p class="lead">Fine-tuning sounds like a data-centre job. With LoRA it is not: a small model can be adapted on one modest GPU, and the adapter file is often smaller than a phone photo. Here is the honest cost and memory maths.</p>
-<p class="byline">By Syed Shahed, Founder &amp; CEO, Syed Enterprises, 15 December 2026, 4 min read</p>
+<p class="byline">By Syed Shahed, Founder &amp; CEO, Syeds Enterprises, 15 December 2026, 4 min read</p>
 <figure><img src="/images/lora-fine-tuning-small-model-cost-guide.jpg" alt="LoRA adapters fine-tuning a small language model on a GPU" width="1600" height="900" fetchpriority="high" style="width:100%;height:auto;border-radius:12px" decoding="async"></figure>
 
 
@@ -158,7 +158,7 @@
 </tbody></table>
 <p>Activations are the variable part: they grow with batch size and sequence length, so if you run out of memory, shrink those before shrinking the model. The <a href="https://huggingface.co/docs/peft/index">Hugging Face PEFT documentation</a> is the primary reference for the adapter configuration itself.</p>
 <h2>What we actually trained, and what it cost us</h2>
-<p>This is not theory for us. Syed Enterprises has published two small LoRA models. The first is a Qwen2.5-0.5B adapter for invoice extraction, which reached 99.5% on its first evaluation run and 99.8% after a retrain, and passed 8 of 8 checks on an unseen invoice. The second is a Qwen2.5-1.5B adapter trained on 600 instruction pairs across 15 skill categories; training loss finished at 0.7678 and a keyword-hit evaluation scored 59.1%.</p>
+<p>This is not theory for us. Syeds Enterprises has published two small LoRA models. The first is a Qwen2.5-0.5B adapter for invoice extraction, which reached 99.5% on its first evaluation run and 99.8% after a retrain, and passed 8 of 8 checks on an unseen invoice. The second is a Qwen2.5-1.5B adapter trained on 600 instruction pairs across 15 skill categories; training loss finished at 0.7678 and a keyword-hit evaluation scored 59.1%.</p>
 <p>Read those numbers the honest way. The invoice model looks strong because its task is narrow and its evaluation is narrow too. The 1.5B model at 59.1% is behaviour <em>started</em>, not mastered. Small models reward narrow tasks and punish vague ones, and any vendor who quotes you an accuracy figure without describing the test set is selling, not reporting. Our <a href="/articles/invoice-extraction-ai-small-model-vs-ocr/">invoice extraction comparison</a> goes deeper on that first model.</p>
 <h2>The steps, in order</h2>
 <h3>1. Write the evaluation before the dataset</h3>
@@ -182,7 +182,7 @@
 </div></div></section>
 </main>
 <footer class="site-foot"><div class="container">
-<p class="foot-word">Syed Enterprises</p>
+<p class="foot-word">Syeds Enterprises</p>
 <div class="foot-grid">
 <div class="foot-col"><p class="foot-head">Ventures</p><ul>
 <li><a href="https://www.estatepath.online">Estate Path</a></li>
@@ -207,7 +207,7 @@
 <li><a href="https://www.facebook.com/syed.shahed.273196">Facebook</a></li>
 </ul></div>
 </div>
-<p class="foot-note">&copy; 2026 Syed Enterprises. Founded by Syed Shahed, Hyderabad, India. Every figure on this site is stated as it is: no invented metrics, no borrowed logos, no testimonials. <a href="/privacy">Privacy policy</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/disclaimer">Disclaimer</a>.</p>
+<p class="foot-note">&copy; 2026 Syeds Enterprises. Founded by Syed Shahed, Hyderabad, India. Every figure on this site is stated as it is: no invented metrics, no borrowed logos, no testimonials. <a href="/privacy">Privacy policy</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/disclaimer">Disclaimer</a>.</p>
 </div></footer>
 <button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script src="/site.js" defer></script>

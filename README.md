@@ -23,7 +23,7 @@
 
 ## 🚀 What I'm building
 
-**Syed Enterprises** — one company, 12 ventures: real estate, AI tools, SEO tools, Web3 safety, education and digital products. Built in public, with honest status on every line.
+**Syeds Enterprises** — one company, 12 ventures: real estate, AI tools, SEO tools, Web3 safety, education and digital products. Built in public, with honest status on every line.
 
 | Venture | What it is | Link |
 |---|---|---|

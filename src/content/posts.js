@@ -7,7 +7,7 @@ export const posts = [
     title: 'Why build nine small products instead of one big bet?',
     excerpt: 'A portfolio of focused experiments can teach faster than a single idea protected for too long.',
     body: [
-      'There is a useful tension between focus and curiosity. Syed Enterprises exists to hold both: make one thing useful, then stay open to the next problem that deserves attention.',
+      'There is a useful tension between focus and curiosity. Syeds Enterprises exists to hold both: make one thing useful, then stay open to the next problem that deserves attention.',
       'The ventures are deliberately different. Estate Path is about making a complicated decision clearer. RepRoster is about reducing daily admin. Web3User is a careful experiment in policy and permission. Different users, same instinct: ship an answer instead of only describing the problem.',
       'The goal is not to pretend every experiment will become a giant company. The goal is to create a body of work that gets sharper with every launch.'
     ]
