@@ -36,9 +36,9 @@
 | 📚 **Gumroad products** | Florida real estate exam prep packs | [syedventures.gumroad.com](https://syedventures.gumroad.com) |
 | 🎓 **StemTutor (Maieutic)** | Socratic STEM tutor — calculus, physics, chemistry; spoiler-free hints, photo input, KaTeX. New, runs on your own Gemini key | [github.com/syedsenterprises/StemTutor](https://github.com/syedsenterprises/StemTutor) |
 | 🤖 **E.D.I.T.H Agent** | Open operator-agent system prompt + fine-tuned Qwen2.5-1.5B model (59.1% held-out eval, stated plainly) | [github.com/syedsenterprises/edith-agent](https://github.com/syedsenterprises/edith-agent) |
-| 📊 **Command Dashboard** | All earnings, methods & progress in one place | [syedsenterprises.github.io/dashboard](https://syedsenterprises.github.io/dashboard/) |
+| 📊 **Command Dashboard** | All ventures, methods & progress in one place | [syedsenterprises.github.io/dashboard](https://syedsenterprises.github.io/dashboard/) |
 
-> 💰 **Building in public, honestly:** $20 earned so far, on the road to a $500 goal. First sale: a $20 sponsored link placement for Krea on LookForIt.
+> 🚀 **Building in public:** shipping SEO tools, AI agent security and games from Hyderabad — one founder, no team, no funding.
 
 ---
 
