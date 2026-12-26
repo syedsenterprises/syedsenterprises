@@ -2,7 +2,7 @@
 
 <!-- Typing animation -->
 <a href="https://syedsenterprises.org">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=F2C94C&center=true&vCenter=true&width=600&lines=One+Company%2C+Many+Ventures;Building+in+public%2C+every+day;Founder+%E2%80%94+Syed+Enterprises" alt="Typing animation" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=F2C94C&center=true&vCenter=true&width=600&lines=One+Company%2C+Many+Ventures;Building+in+public%2C+every+day;Founder+%E2%80%94+Syeds+Enterprises" alt="Typing animation" />
 </a>
 
 ### Hi, I'm Syed Shahed 👋 — a final-year B.Sc. Computer Science student from Hyderabad, building a one-founder venture company in public.
@@ -23,14 +23,15 @@
 
 ## 🚀 What I'm building
 
-**Syeds Enterprises** — one company, 12 ventures: real estate, AI tools, SEO tools, Web3 safety, education and digital products. Built in public, with honest status on every line.
+**Syeds Enterprises** — one company, 14 ventures: real estate, AI tools, SEO tools, Web3 safety, education and digital products. Built in public, with honest status on every line.
 
 | Venture | What it is | Link |
 |---|---|---|
 | 🏠 **Estate Path** | Florida real estate guides, mortgage calculator & exam prep — 58 articles | [estatepath.online](https://www.estatepath.online) |
 | 🔍 **LookForIt** | Directory of 153 verified AI tools + 51 articles | [lookforit.xyz](https://lookforit.xyz) |
 | 📈 **SEOForge** | SEO, ads & links in one place — free audit, rank tracking, RaaS $30/link | [seoforge.syedsenterprises.org](https://seoforge.syedsenterprises.org) |
-| 🛡️ **Fraud Checker** | Free open-source scam checker — message, link, UPI ID & call checks | [github.com/syedsenterprises/fraud-checker](https://github.com/syedsenterprises/fraud-checker) |
+| 🛡️ **Fraud Checker** | Free scam shield for India — 7 checkers, 14 Indian languages, rules decide & Gemini explains | [fraud.syedsenterprises.org](https://fraud.syedsenterprises.org) |
+| 🔐 **Security Suite** | Suite home for Syeds Enterprises security tools — planned pricing, emergency guidance always free | [security.syedsenterprises.org](https://security.syedsenterprises.org) |
 | 🇮🇳 **Let Us Assume** | Money-making guides for India — 31 articles | [letusassume.in](https://www.letusassume.in) |
 | 🔐 **Web3User** | Off-chain permission lab for AI agents — 21% production-ready, not for real funds | [web3user.tech](https://web3user.tech) |
 | 📚 **Gumroad products** | Florida real estate exam prep packs | [syedventures.gumroad.com](https://syedventures.gumroad.com) |
@@ -77,7 +78,7 @@
 | [edith-agent](https://github.com/syedsenterprises/edith-agent) | Operator AI agent: system prompt for any model + Qwen2.5-1.5B LoRA trained on its skills | Python / Markdown |
 | [invoice-extraction-lora](https://github.com/syedsenterprises/invoice-extraction-lora) | Qwen2.5-0.5B LoRA: invoice text → structured JSON, 99.8% eval accuracy | Python |
 | [seoforge](https://github.com/syedsenterprises/seoforge) | SEO, ads & links in one place — free audit, rank tracking, RaaS | HTML / JavaScript |
-| [fraud-checker](https://github.com/syedsenterprises/fraud-checker) | Free open-source scam checker — runs in your browser, nothing sent to a server | HTML |
+| [fraud-checker](https://github.com/syedsenterprises/fraud-checker) | Free scam shield for India — 7 checkers, 14 Indian languages, live at fraud.syedsenterprises.org | TypeScript / Next.js |
 | [lookforit](https://github.com/syedsenterprises/lookforit) | Directory of 153 verified AI tools | HTML |
 | [Web3User-Permission-Lab](https://github.com/syedsenterprises/Web3User-Permission-Lab) | Off-chain permission SDK for AI agents — policy checks, Ed25519 authorisations, budgets, revocation | TypeScript |
 | [equation-visualizer](https://github.com/syedsenterprises/equation-visualizer) | Live plots, roots, derivatives & step-by-step solving for any equation | Python |

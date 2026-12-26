@@ -124,3 +124,6 @@ A: SEOForge, a live AI SEO platform at version 2.14.0, with Free, Pro $9/month a
 
 - Email: syedsinterprises@gmail.com
 - Contact page: https://syedsenterprises.org/contact/
+
+- Fraud Checker (live, free): https://fraud.syedsenterprises.org — 7 scam checkers in 14 Indian languages; rules decide, Gemini explains.
+- Security Suite (live): https://security.syedsenterprises.org — suite home for Syeds Enterprises security tools; planned pricing, emergency guidance always free.
