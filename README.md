@@ -28,7 +28,7 @@
 | Venture | What it is | Link |
 |---|---|---|
 | 🏠 **Estate Path** | Florida real estate guides, mortgage calculator & exam prep — 58 articles | [estatepath.online](https://www.estatepath.online) |
-| 🔍 **LookForIt** | Directory of 153 verified AI tools + 51 articles | [lookforit.xyz](https://lookforit.xyz) |
+| 🔍 **LookForIt** | Directory of 91 verified AI tools + 57 articles | [lookforit.xyz](https://lookforit.xyz) |
 | 📈 **SEOForge** | SEO, ads & links in one place — free audit, rank tracking, RaaS $30/link | [seoforge.syedsenterprises.org](https://seoforge.syedsenterprises.org) |
 | 🛡️ **Fraud Checker** | Free scam shield for India — 7 checkers, 14 Indian languages, rules decide & Gemini explains | [fraud.syedsenterprises.org](https://fraud.syedsenterprises.org) |
 | 🔐 **Security Suite** | Suite home for Syeds Enterprises security tools — planned pricing, emergency guidance always free | [security.syedsenterprises.org](https://security.syedsenterprises.org) |
@@ -79,7 +79,7 @@
 | [invoice-extraction-lora](https://github.com/syedsenterprises/invoice-extraction-lora) | Qwen2.5-0.5B LoRA: invoice text → structured JSON, 99.8% eval accuracy | Python |
 | [seoforge](https://github.com/syedsenterprises/seoforge) | SEO, ads & links in one place — free audit, rank tracking, RaaS | HTML / JavaScript |
 | [fraud-checker](https://github.com/syedsenterprises/fraud-checker) | Free scam shield for India — 7 checkers, 14 Indian languages, live at fraud.syedsenterprises.org | TypeScript / Next.js |
-| [lookforit](https://github.com/syedsenterprises/lookforit) | Directory of 153 verified AI tools | HTML |
+| [lookforit](https://github.com/syedsenterprises/lookforit) | Directory of 91 verified AI tools | HTML |
 | [Web3User-Permission-Lab](https://github.com/syedsenterprises/Web3User-Permission-Lab) | Off-chain permission SDK for AI agents — policy checks, Ed25519 authorisations, budgets, revocation | TypeScript |
 | [equation-visualizer](https://github.com/syedsenterprises/equation-visualizer) | Live plots, roots, derivatives & step-by-step solving for any equation | Python |
 | [estatepath-theme](https://github.com/syedsenterprises/estatepath-theme) | Clean responsive Blogger theme with dark mode, calculator & SEO schema | HTML/CSS |
@@ -111,7 +111,7 @@
 
 - 🎓 Final-year B.Sc. Computer Science (completing Jul 2027) — semester exams first, building between papers
 - 🔭 Building SEOForge, StemTutor + the Web3User Permission Lab (21% production-ready, production NO-GO until independent audit)
-- 🌱 Growing Estate Path (58 posts, 54 clicks in Nov 2026) + LookForIt (153 tools) traffic
+- 🌱 Growing Estate Path (58 posts, 54 clicks in Nov 2026) + LookForIt (91 verified tools) traffic
 - 📝 Publishing Mon / Wed / Fri on Estate Path
 - 💬 Open to: collaborations, paid link placements, freelance SEO / digital marketing
 

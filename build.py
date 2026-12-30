@@ -33,8 +33,8 @@ NAV = [
 VENTURES = [
     ("Estate Path", "Florida real-estate guides written for buyers, sellers and first-time investors, with a mortgage calculator for working out real monthly costs. The site runs on Blogger and holds 49 posts, each one researched and written to answer a question a real buyer would ask, from loan limits and closing costs to neighbourhood guides. It is also the live proof behind the SEO content writing service: every post on it was written the same way a client article would be. Estate Path exists because buying a home in Florida is full of numbers that are hard to find in one place, and a clear guide with the sums shown is worth more than a sales pitch.",
      "Live, 49 posts", "https://www.estatepath.online", "Visit Estate Path"),
-    ("LookForIt", "A directory of AI tools, built for people who want to find the right tool without wading through sponsored lists. It lists 153 tools across its categories, each one checked before it goes live, and 46 articles that explain how to choose between tools and how to use them well. LookForIt runs on GitHub Pages and is the venture that earned the company's first money: a $20 sponsored listing from Krea, sold on the strength of real visitors, not promises. It exists because the AI tool market grows faster than anyone can follow, and a short, honest list beats a long, paid one.",
-     "Live, 153 tools, 46 articles", "https://lookforit.xyz", "Visit LookForIt"),
+    ("LookForIt", "A directory of AI tools, built for people who want to find the right tool without wading through sponsored lists. It lists 91 verified tools across its categories, each one checked before it goes live, and 57 articles that explain how to choose between tools and how to use them well. LookForIt runs on Vercel with a Monday launch board and is the venture that earned the company's first money: a $20 sponsored listing from Krea, sold on the strength of real visitors, not promises. It exists because the AI tool market grows faster than anyone can follow, and a short, honest list beats a long, paid one.",
+     "Live, 91 verified tools, 57 articles", "https://lookforit.xyz", "Visit LookForIt"),
     ("Let Us Assume", "Ways to earn money online in India, written for students and first-time earners who have no budget and no team. The site holds 25 posts, and every one of them starts from the same rule: name the exact path, the exact numbers and what did not work, and skip anything that asks you to pay before you earn. It exists because most advice about earning online hides the fee, hides the date and rounds the number up until it sounds like a system. Let Us Assume does the opposite, and the first $20 story on this site came out of the same habit.",
      "Live", "https://www.letusassume.in", "Visit Let Us Assume"),
     ("RepRoaster", "Gym management software for independent gyms, built to handle memberships, sessions and day-to-day running without the cost of an enterprise system. RepRoaster is paused and its site is offline. The work stopped because the founder's time moved to the ventures that already had users and income, and a paused project is stated as paused rather than dressed up as live. It stays in the index because it happened, and because the work behind it may be picked up again when there is time to finish it properly.",
@@ -552,7 +552,7 @@ def services_page():
 <p class="visit"><a href="https://www.estatepath.online">See Estate Path</a></p></article>
 <article class="card"><h2>Web Apps &amp; Tools</h2>
 <p>Small, useful web apps: calculators, directories, CRMs and management tools.</p>
-<p>Each app is built to do one job well, and to keep doing it without constant attention. The work is published openly, so a client can see the code and the live result before asking for anything similar. Live proof: LookForIt, a directory of 153 AI tools, and SEOForge, the company's live SEO platform at version v2.14.0. The Estate Path CRM is offline and a restart is pending, so it is not listed as proof here.</p>
+<p>Each app is built to do one job well, and to keep doing it without constant attention. The work is published openly, so a client can see the code and the live result before asking for anything similar. Live proof: LookForIt, a directory of 91 verified AI tools, and SEOForge, the company's live SEO platform at version v2.14.0. The Estate Path CRM is offline and a restart is pending, so it is not listed as proof here.</p>
 <p class="visit"><a href="https://lookforit.xyz">See LookForIt</a></p></article>
 <article class="card"><h2>Game Development</h2>
 <p>Browser games and gameplay content, from arcade-style games to full playthroughs.</p>
@@ -740,7 +740,7 @@ def transplant_article(fname):
                    r'\1<h2>\2</h2>', inner, flags=re.S)
     # Fix stale counts to the verified 3 Dec 2026 figures.
     inner = inner.replace("39 published posts", "49 published posts")
-    inner = inner.replace("43 articles", "46 articles")
+    inner = inner.replace("43 articles", "57 articles")
     # Fix hash-route and absolute links to real paths.
     inner = inner.replace('href="https://www.lookforit.xyz"', 'href="https://lookforit.xyz"')
     inner = inner.replace('href="https://syedsenterprises.org/"', 'href="/"')
