@@ -48,7 +48,7 @@ Security:
 
 SEO and tools:
 - SEOForge — AI SEO platform, live v2.14.0; Free, Pro $9/month, Agency $29/month — https://seoforge.syedsenterprises.org/
-- LookForIt — AI tools directory, 91 verified AI tools listed — https://lookforit.xyz
+- LookForIt — Monday launch platform for AI tools, 91 verified tool pages, free badge launches, community and honest analytics, no fake ratings — https://lookforit.xyz
 - Agensi Skills — 24 workflow skills at $9 each — https://agensi.io/creators/syeds-enterprises
 
 Education:
